@@ -1,535 +1,486 @@
-인기 순위 수집 시각: 2026. 12. 16. 오전 12:13:26
+인기 순위 수집 시각: 2026. 12. 16. 오후 6:24:40
 
-### 네이버 많이 본 뉴스 (언론사별 순위) (411개)
-전자신문 1위 | 아파트 지하에 '데이터센터' 생기자…“한겨울에도 에어컨 풀가동·45도 넘는 수돗물 콸콸” | https://n.news.naver.com/article/030/0003497194?ntype=RANKING
-전자신문 2위 | 주식으로 '2억4000만원' 날린 '월급 294만원' 직장인…전문가가 내린 '물타기 처방'은 | https://n.news.naver.com/article/030/0003497269?ntype=RANKING
-전자신문 3위 | 17세 소녀 살해해 감옥 갔는데… 매달 600만원씩 받는 호주 남성 | https://n.news.naver.com/article/030/0003497349?ntype=RANKING
-전자신문 4위 | '오토바이 막은' 청담 아파트서 50대 배달기사 분신 시도 | https://n.news.naver.com/article/030/0003497282?ntype=RANKING
-전자신문 5위 | 세계 최고령보다 14살이나 많다?… 태국 '130세 할머니'의 미스터리 | https://n.news.naver.com/article/030/0003496886?ntype=RANKING
-이데일리 1위 | “놀러 왔냐?” 정장 입은 정상들 사이 반팔·청바지…라브로프의 계산된 무례? | https://n.news.naver.com/article/018/0006425729?ntype=RANKING
-이데일리 2위 | 한파쉼터부터 찾은 한준호 행안장관…“취임식보다 현장 점검” | https://n.news.naver.com/article/018/0006425896?ntype=RANKING
-이데일리 3위 | 박지원 “한준호, 이름 외엔 다 거짓말 아니냐지만…개과천선하길” | https://n.news.naver.com/article/018/0006425947?ntype=RANKING
-이데일리 4위 | "불안 떨치려 쾌락 좇았다"…'아동 성매매' 최영중, 징역 15년 구형 | https://n.news.naver.com/article/018/0006425948?ntype=RANKING
-이데일리 5위 | 코스피 어쩌나…하이닉스 자사주 20조 실탄 소진 임박 | https://n.news.naver.com/article/018/0006425856?ntype=RANKING
-JTBC 1위 | '윤석열 퇴진' 외쳤던 학생들…지금은 '대법원장 탄핵 반대' | https://n.news.naver.com/article/437/0000525715?ntype=RANKING
-JTBC 2위 | "딸 의식 돌아와도…" 울먹인 엄마 앞 최충락은 또 "심신미약" | https://n.news.naver.com/article/437/0000525731?ntype=RANKING
-JTBC 3위 | 친명도 "실망을 넘어 절망"…'2030 분노' 파고드는 국힘 | https://n.news.naver.com/article/437/0000525711?ntype=RANKING
-JTBC 4위 | [르포] 150㎝ 넘는 '눈폭탄' 쏟아졌다…고립된 주민들 사투 | https://n.news.naver.com/article/437/0000525737?ntype=RANKING
-JTBC 5위 | "미국산은 못하던 걸 해주네"…'모두의 AI' 첫날 반응 | https://n.news.naver.com/article/437/0000525716?ntype=RANKING
-뉴스1 1위 | 이혜영 "40억 빚 대납" vs 이상민 "채무 70억뿐, 110억 아냐"…이혼 21년 만에 공방(종합) | https://n.news.naver.com/article/421/0009346797?ntype=RANKING
-뉴스1 2위 | '수능 만점' 삼수생 "자존감이 아주 낮았던 시기, 여자친구가 지켜줬다" | https://n.news.naver.com/article/421/0009345982?ntype=RANKING
-뉴스1 3위 | 박지원 "한준호, 숨소리·이름 외엔 다 거짓말 아니냐…개과천선하길" | https://n.news.naver.com/article/421/0009346949?ntype=RANKING
-뉴스1 4위 | 한동훈 측 "주최 측 동의 얻어 참석"…영남대 총학 "정치인 초청 안 해" | https://n.news.naver.com/article/421/0009347028?ntype=RANKING
-뉴스1 5위 | 이채원 양 유족 "이럴 거면 장윤기 풀어줘라…내가 죽이겠다" 절규 | https://n.news.naver.com/article/421/0009345838?ntype=RANKING
-KBS 1위 | “이 아기는 얼마?”…소독차 쫓던 4살 팔아넘긴 대한민국 | https://n.news.naver.com/article/056/0012313866?ntype=RANKING
-KBS 2위 | 대학가 시국선언 ‘거리로’…‘공동 행동’ 나서나 | https://n.news.naver.com/article/056/0012313842?ntype=RANKING
-KBS 3위 | “공항까지 17만 원”…외국인 노리는 ‘무면허 택시’의 질주 [현장K] | https://n.news.naver.com/article/056/0012313847?ntype=RANKING
-KBS 4위 | ‘대기’ 팻말 아래 앉히고 퇴사 압박…DL이앤씨 지속적 ‘갑질’ | https://n.news.naver.com/article/056/0012313892?ntype=RANKING
-KBS 5위 | ‘성과로 보답’ 기대한다지만…첩첩산중 한준호 | https://n.news.naver.com/article/056/0012313846?ntype=RANKING
-서울경제 1위 | 매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히 조심해야 | https://n.news.naver.com/article/011/0004693181?ntype=RANKING
-서울경제 2위 | “이걸 국가가 내준다고?” 자녀 둔 부모들 희소식…벌써 10만명 신청했다 | https://n.news.naver.com/article/011/0004693172?ntype=RANKING
-서울경제 3위 | 공장에 ‘키 165㎝·몸무게 60㎏’ 신입이 떴다…힘든 일 맡는다는 직원의 정체 | https://n.news.naver.com/article/011/0004692999?ntype=RANKING
-서울경제 4위 | [단독] “대기업 설치기사라길래 믿었는데”…신종 중고거래 사기 ‘주의보’ | https://n.news.naver.com/article/011/0004693018?ntype=RANKING
-서울경제 5위 | “갑자기 수돗물이 뜨거워졌다”…日 아파트 지하에 들어선 ‘이것’ 뭐길래 | https://n.news.naver.com/article/011/0004693189?ntype=RANKING
-한국일보 1위 | 이상민, 이혜영 40억 변제에 "모두 내가 갚았다"…이혼 21년 만의 '빚 공방' | https://n.news.naver.com/article/469/0000971499?ntype=RANKING
-한국일보 2위 | 서산 스쿨존 믿고 건너던 초1 어린이, 45인승 버스에 치여 숨졌다 | https://n.news.naver.com/article/469/0000971631?ntype=RANKING
-한국일보 3위 | 서울대 교수 출신 원로도 포함… '국악계 성착취' 3명 이력 공개 | https://n.news.naver.com/article/469/0000971602?ntype=RANKING
-한국일보 4위 | 외신은 "정치 보복", 대학가는 시국선언… 조희대 탄핵 여론전 꼬이는 與 | https://n.news.naver.com/article/469/0000971628?ntype=RANKING
-한국일보 5위 | "배신자" 욕설에 물건 투척까지… 영남대 집회서 봉변당한 한동훈 | https://n.news.naver.com/article/469/0000971629?ntype=RANKING
-중앙일보 1위 | 배달기사 결국 분신 시도…‘배달 갑질 논란’ 청담 아파트 발칵 | https://n.news.naver.com/article/025/0003572662?ntype=RANKING
-중앙일보 2위 | 송은이 ‘157억 사옥’ 카페서 불륜 사건…“법원 명령에 CCTV 제출” | https://n.news.naver.com/article/025/0003572616?ntype=RANKING
-중앙일보 3위 | 무보수인데 권한은 부총리급…‘중기 대통령’ 진흙탕 선거 | https://n.news.naver.com/article/025/0003572742?ntype=RANKING
-중앙일보 4위 | 유재석 ‘올해의 예능인’ 1위…박나래, 11년만에 ‘톱10’ 빠졌다 | https://n.news.naver.com/article/025/0003572685?ntype=RANKING
-중앙일보 5위 | “이 법칙 통하네?”…백수 부부, 여행 1억 쓰고도 돈 불린 비밀 | https://n.news.naver.com/article/025/0003572713?ntype=RANKING
-경향신문 1위 | 김어준, 3500만뷰 ‘이삭토스트 알바생’에 “저 정도도 못 하는 알바가 있나” | https://n.news.naver.com/article/032/0003489127?ntype=RANKING
-경향신문 2위 | [속보]경찰, 한동훈 ‘폭행 혐의’ 70대 여성 임의동행해 수사···“에코백 휘둘러” | https://n.news.naver.com/article/032/0003489213?ntype=RANKING
-경향신문 3위 | ‘김구 선생님 보고 계십니까’···강유정 장관이 취임 첫 날 김구 묘역 찾은 이유는? | https://n.news.naver.com/article/032/0003489114?ntype=RANKING
-경향신문 4위 | [속보]문재인 전 대통령 ‘뇌물 혐의’ 국민참여재판 취소 | https://n.news.naver.com/article/032/0003489128?ntype=RANKING
-경향신문 5위 | 80년 된 노래가 신곡 이겼다···빌보드 1~14위 싹쓸이한 ‘불후의 크리스마스 캐럴’ | https://n.news.naver.com/article/032/0003489184?ntype=RANKING
-아시아경제 1위 | '앗 뜨거!' 45도 수돗물이 콸콸…아파트 지하에 데이터센터 들어서자 '이상 현상' 잇따라 | https://n.news.naver.com/article/277/0005856365?ntype=RANKING
-아시아경제 2위 | 화장실에서 발견된 '수상한 펜' 알고보니…명문대 '발칵' 뒤집힌 이유 | https://n.news.naver.com/article/277/0005856524?ntype=RANKING
-아시아경제 3위 | "예쁘다고 뉴스까지? 물론 기분 좋지만"…'50만 뷰' 터진 영어 강사의 고백 | https://n.news.naver.com/article/277/0005856742?ntype=RANKING
-아시아경제 4위 | "청약통장이 무슨 소용" 해약자 급증하는데…국회, '이자 지급' 예산 줄였다 | https://n.news.naver.com/article/277/0005856376?ntype=RANKING
-아시아경제 5위 | "우리 회사 신입은 키 165㎝·몸무게 60㎏"…볼보 공장서 실전 훈련 나선 로봇 | https://n.news.naver.com/article/277/0005856549?ntype=RANKING
-동아일보 1위 | 쏟아진 커피 뒤집어 쓴 중년의 손님들, 조용히 건넨 것은…알바생 ‘울음’ | https://n.news.naver.com/article/020/0003770034?ntype=RANKING
-동아일보 2위 | 한준호 장관 “공무원 1시간은 5200만 시간”…李 단골 발언 인용 | https://n.news.naver.com/article/020/0003769988?ntype=RANKING
-동아일보 3위 | 李, 강금실 임웅순 홍익표도 임명?…국힘 “청문회 할 필요 뭔가” | https://n.news.naver.com/article/020/0003769979?ntype=RANKING
-동아일보 4위 | “모두의 AI야, 광화문 식당 예약해줘” 해보니…예약 화면 오류 떠 | https://n.news.naver.com/article/020/0003770011?ntype=RANKING
-동아일보 5위 | 70대女 휘두른 에코백에 얼굴 맞은 한동훈…경찰, 폭행 혐의 수사 | https://n.news.naver.com/article/020/0003770013?ntype=RANKING
-머니투데이 1위 | "문 잠긴 레슨실서"…'성폭력' 국악인에 전 서울대 교수·대통령상 수상자 | https://n.news.naver.com/article/008/0005455822?ntype=RANKING
-머니투데이 2위 | 차 지붕 위에 아기 신발 두고 '아차'…찾으러 갔다 울컥한 이유[오따뉴] | https://n.news.naver.com/article/008/0005455805?ntype=RANKING
-머니투데이 3위 | '이게 한국인 양심'…주인 없는 옷가게 바닥에 지폐 수북, 무슨 일? | https://n.news.naver.com/article/008/0005455779?ntype=RANKING
-머니투데이 4위 | 100억 중 60억 집주인이 대출…압구정동 거래 40% '셀러 파이낸싱' | https://n.news.naver.com/article/008/0005455666?ntype=RANKING
-머니투데이 5위 | 집회 현장서 날아온 물건에 맞아 주저앉은 한동훈…70대 여성 조사 | https://n.news.naver.com/article/008/0005455818?ntype=RANKING
-뉴시스 1위 | 한동훈, 영남대 집회서 봉변…얼굴 맞는 순간(영상) | https://n.news.naver.com/article/003/0014385489?ntype=RANKING
-뉴시스 2위 | 김혜경 여사, G20 배우자 오찬서 '남대문시장 팔찌' 착용…이 대통령이 선물 | https://n.news.naver.com/article/003/0014385552?ntype=RANKING
-뉴시스 3위 | "기아만 선물? 자존심 건드려" 현대차 노조, 사내 방송장비 '타격' 왜 | https://n.news.naver.com/article/003/0014385027?ntype=RANKING
-뉴시스 4위 | "심부름은 척척, 눈치는 아직"…'모두의 AI' 3종 직접 써보니(종합) | https://n.news.naver.com/article/003/0014385445?ntype=RANKING
-뉴시스 5위 | 한준호, 취임 첫날부터 재난안전 챙기기…오후 3곳 방문 | https://n.news.naver.com/article/003/0014384211?ntype=RANKING
-파이낸셜뉴스 1위 | 이혜영 '40억 빚 변제' 주장에 이상민 반박…"채무 총액 70억, 110억 아냐" | https://n.news.naver.com/article/014/0005619540?ntype=RANKING
-파이낸셜뉴스 2위 | 이채원양 母 "이럴 거면 장윤기 풀어줘라…내가 죽이겠다" 절규 | https://n.news.naver.com/article/014/0005619537?ntype=RANKING
-파이낸셜뉴스 3위 | "AI인 줄 알았다? 그 정도 아닙니다" 미모로 화제된 영어 강사, '성형 의혹' 직접 해명 | https://n.news.naver.com/article/014/0005619163?ntype=RANKING
-파이낸셜뉴스 4위 | 외신도 '정치적 보복' 지적...민주당, 조희대 탄핵 설득 진땀 | https://n.news.naver.com/article/014/0005619602?ntype=RANKING
-파이낸셜뉴스 5위 | "엄마에게 남친 들킬까 봐 '꿀꺽'"... 6㎝ 휴대전화 통째로 삼킨 10대 소녀, 결국 [헬스톡] | https://n.news.naver.com/article/014/0005619502?ntype=RANKING
-매경이코노미 1위 | “60일 안에 전기·물 끊길 수도”…MS 사장의 경고 | https://n.news.naver.com/article/024/0000110324?ntype=RANKING
-매경이코노미 2위 | 삼성전기, 역대급 실적에 300% 격려금 쏜다 | https://n.news.naver.com/article/024/0000110338?ntype=RANKING
-매경이코노미 3위 | “비상장이 상장 시장 삼켰다”…美 30년 새 상장사 반토막 | https://n.news.naver.com/article/024/0000110334?ntype=RANKING
-매경이코노미 4위 | 역시 반도체…삼성전자 5년 만에 입사 선호도 1위 | https://n.news.naver.com/article/024/0000110335?ntype=RANKING
-매경이코노미 5위 | 덕은·삼송·지축…고양시 중심이 바뀐다 [감평사의 부동산 현장진단] | https://n.news.naver.com/article/024/0000110340?ntype=RANKING
-MBC 1위 | 무너진 신뢰, 예고된 수사‥'싸늘한 첫날' 시험대 오른 한준호 | https://n.news.naver.com/article/214/0001542337?ntype=RANKING
-MBC 2위 | "버스가 날아갔다니까!" 초토화‥'돌진' 또 중국산 전기버스 | https://n.news.naver.com/article/214/0001542354?ntype=RANKING
-MBC 3위 | 전국 대학병원급 15곳에서 진료 불가‥무너지는 소아중환자실 | https://n.news.naver.com/article/214/0001542349?ntype=RANKING
-MBC 4위 | "오토바이 허용하라!" 라이더 '분신 시도'‥난리 난 청담동 | https://n.news.naver.com/article/214/0001542353?ntype=RANKING
-MBC 5위 | 다카이치 기다렸다 악수 청하더니‥시진핑 면전서 中 겨냥 강경 발언 | https://n.news.naver.com/article/214/0001542254?ntype=RANKING
-디지털타임스 1위 | [속보] 영등포서 시내버스가 ‘쾅 쾅 쾅’ 8중 추돌사고…1명 사망, 2명 부상 | https://n.news.naver.com/article/029/0003064613?ntype=RANKING
-디지털타임스 2위 | [속보] 60대 기사 “미처 못봐”…스쿨존서 7세 초등생 대형버스에 치여 사망 | https://n.news.naver.com/article/029/0003064699?ntype=RANKING
-디지털타임스 3위 | [속보] ‘쌍방울 대북송금’ 이화영, 성탄절 가석방 제외…“요건 충족” 반발 | https://n.news.naver.com/article/029/0003064704?ntype=RANKING
-디지털타임스 4위 | 曺 탄핵규탄 집회서 한동훈 얼굴에 투척 70대 여성 검거…韓 “학생 결기 집중해달라” | https://n.news.naver.com/article/029/0003064698?ntype=RANKING
-디지털타임스 5위 | 조 탄핵·한준호 끓는 민심, ‘돈’으로 달랜다…민주, ‘국민 배당’ 이어 ‘국민지갑 수호 TF’ | https://n.news.naver.com/article/029/0003064570?ntype=RANKING
-조선일보 1위 | 박지원 “한준호, 숨소리·이름 외에 다 거짓말 아니냐" | https://n.news.naver.com/article/023/0004015549?ntype=RANKING
-조선일보 2위 | ‘조희대 탄핵 찬성’ 서울대 시국선언, ‘79학번 OB’와 대진연이 주도? | https://n.news.naver.com/article/023/0004015431?ntype=RANKING
-조선일보 3위 | 한동훈, 영남대서 폭행당해… 탄핵 반대 집회 중에 ‘봉변’ | https://n.news.naver.com/article/023/0004015534?ntype=RANKING
-조선일보 4위 | 美 핵 연구소, 단 2명에 뚫렸다... 현실로 다가온 ‘AI 둠스데이’ | https://n.news.naver.com/article/023/0004015518?ntype=RANKING
-조선일보 5위 | 대북 송금 수사했다고... 박상용 검사 면직 처분 | https://n.news.naver.com/article/023/0004015513?ntype=RANKING
-SBS 1위 | 외신 불러 탄핵 해명…일본 기자 "들을수록 정치 보복" | https://n.news.naver.com/article/055/0001410736?ntype=RANKING
-SBS 2위 | '10억 체납' 유튜버도 걸렸다…숨긴 사치품 10억 상당 | https://n.news.naver.com/article/055/0001410746?ntype=RANKING
-SBS 3위 | 예매했는데 "화장실 옆 바닥 앉았다"…'유령 좌석' 진실 | https://n.news.naver.com/article/055/0001410744?ntype=RANKING
-SBS 4위 | 부모 같은 스승이 추행…"성범죄 더 있다" 국악계 폭로 | https://n.news.naver.com/article/055/0001410747?ntype=RANKING
-SBS 5위 | 학교 후문 돌진해 초등학생 치고…70대 운전자 사망 | https://n.news.naver.com/article/055/0001410742?ntype=RANKING
-서울신문 1위 | “2억 주고 저걸 왜 사” 반전…“종말 올 것” 난리 난 AI 연구원들 ‘충격 근황’ [월드픽] | https://n.news.naver.com/article/081/0003709160?ntype=RANKING
-서울신문 2위 | “돈 없으면 몸으로 내” 성관계 요구… ‘일가족 살해 사건’ 유명 男변호사에 벌금형 선고한 獨법원 [월드픽] | https://n.news.naver.com/article/081/0003709153?ntype=RANKING
-서울신문 3위 | “생리 터진 게 어때서?” 피 흘리면서도 마라톤 완주한 22세 韓선수…포기 안 한 이유 [이슈픽] | https://n.news.naver.com/article/081/0003709099?ntype=RANKING
-서울신문 4위 | 충남 서산서 횡단보도 건너던 초등학생, 통근버스에 치여 숨져 | https://n.news.naver.com/article/081/0003709159?ntype=RANKING
-서울신문 5위 | “음식 흡입하더니 퉤”…유명 먹방 인플루언서, ‘먹뱉’ 포착 논란 [월드픽] | https://n.news.naver.com/article/081/0003709165?ntype=RANKING
-YTN 1위 | '배신자' 항의 속 한동훈 봉변...집회는 끝까지 참석 | https://n.news.naver.com/article/052/0002447271?ntype=RANKING
-YTN 2위 | 시내버스가 7대 추돌해 1명 사망..."브레이크 미작동" 주장 | https://n.news.naver.com/article/052/0002447250?ntype=RANKING
-YTN 3위 | 대학생들 거리로...'조희대 탄핵' 커지는 찬반 목소리 | https://n.news.naver.com/article/052/0002447270?ntype=RANKING
-YTN 4위 | 런던·도쿄·뉴욕·파리 다음은 서울...'세계 5대 도시' 첫 진입 | https://n.news.naver.com/article/052/0002447256?ntype=RANKING
-YTN 5위 | [단독] 육아휴직 내자 대기발령에 팀 해체?...밀치며 폭언도 | https://n.news.naver.com/article/052/0002447005?ntype=RANKING
-한국경제 1위 | "엄마가 20년 전 입던 건데"…요즘 뜨는 '뜻밖의 패션' | https://n.news.naver.com/article/015/0005366131?ntype=RANKING
-한국경제 2위 | "몽클레르 이제 못 입겠다"…대치맘들 갈아탄 '이 패딩' | https://n.news.naver.com/article/015/0005366031?ntype=RANKING
-한국경제 3위 | 너도나도 '유니클로' 입더니 해냈다…한국서 세운 '대기록' | https://n.news.naver.com/article/015/0005366146?ntype=RANKING
-한국경제 4위 | "장윤기, 차라리 풀어줘라 내가 죽이겠다"…딸 잃은 엄마 절규 | https://n.news.naver.com/article/015/0005366140?ntype=RANKING
-한국경제 5위 | '집회서 봉변' 한동훈 "전 괜찮다…힘들어도 함께 가겠다" | https://n.news.naver.com/article/015/0005366147?ntype=RANKING
-노컷뉴스 1위 | "내 딸 앗아가고도 아무렇지 않은 장윤기"…엄마는 울부짖었다 | https://n.news.naver.com/article/079/0004220346?ntype=RANKING
-노컷뉴스 2위 | 이준석, 李대통령 향해 "대한민국 사랑하는 사람은 망가뜨리지 않아" | https://n.news.naver.com/article/079/0004220625?ntype=RANKING
-노컷뉴스 3위 | S대 출신 50세 늦깎이 9급 신규 공무원의 하루, 유튜브 128만뷰 돌파 | https://n.news.naver.com/article/079/0004220441?ntype=RANKING
-노컷뉴스 4위 | 김어준 "저것보다 못하면 잘려야"…3500만뷰 '이삭토스트 알바' 영상 폄하 논란 | https://n.news.naver.com/article/079/0004220606?ntype=RANKING
-노컷뉴스 5위 | 자신의 아파트 술자리서 여성 2명 살해한 50대 구속 | https://n.news.naver.com/article/079/0004220642?ntype=RANKING
-비즈워치 1위 | 외국인 또 2.8조 던졌다...코스피, 5000선 간신히 턱걸이 | https://n.news.naver.com/article/648/0000053546?ntype=RANKING
-비즈워치 2위 | 이명희 신세계 회장 집 공시가 327억, 보유세는 7억 | https://n.news.naver.com/article/648/0000053553?ntype=RANKING
-비즈워치 3위 | AI안경 열풍에도 통신사들 시큰둥한 이유는? | https://n.news.naver.com/article/648/0000053522?ntype=RANKING
-비즈워치 4위 | [모두의 AI]KTX 예약 왜 안되나 봤더니 | https://n.news.naver.com/article/648/0000053542?ntype=RANKING
-비즈워치 5위 | [단독]'성과급도 임금'...미래에셋증권 노조, 퇴직금 집단 소송 추진 | https://n.news.naver.com/article/648/0000053541?ntype=RANKING
-강원일보 1위 | 시내버스 8중 추돌사고…오토바이 운전자 사망·여성 2명 부상 | https://n.news.naver.com/article/087/0001238022?ntype=RANKING
-강원일보 2위 | “술자리서 처음 만났는데 반말·조롱했다”…여자친구 지인 2명 흉기로 살해한 50대 남성 구속 | https://n.news.naver.com/article/087/0001237989?ntype=RANKING
-강원일보 3위 | 광주 여고생 살해범 장윤기 “기절시켰더라면 어땠을까 생각했다”…납치·성폭행 성공시키지 못한 범행 곱씹어 | https://n.news.naver.com/article/087/0001238084?ntype=RANKING
-강원일보 4위 | “사리 분별 못한 채 극악무도한 짓 저질러 죄송” 미성년자와 성관계·성착취물 제작 혐의 최영중 전 청주시의원 징역 15년 구형 | https://n.news.naver.com/article/087/0001238093?ntype=RANKING
-강원일보 5위 | 인천 상업시설서 흉기 휘둘러 시민 10명 살해하려 한 최충락, 첫 재판서 범행 사실 인정하면서도 심신 미약 주장 | https://n.news.naver.com/article/087/0001238075?ntype=RANKING
-농민신문 1위 | 세금 10년 넘게 안 냈는데…옷방 열자 9억원어치 명품 ‘우르르’ | https://n.news.naver.com/article/662/0000110714?ntype=RANKING
-농민신문 2위 | “요양원 보낸다고 미안해하지 마라”…어머니의 크리스마스 고백 | https://n.news.naver.com/article/662/0000110708?ntype=RANKING
-농민신문 3위 | 10년 만의 최악 ‘금값 쇼크’…2027년엔 다시 빛날까 | https://n.news.naver.com/article/662/0000110701?ntype=RANKING
-농민신문 4위 | “6분 걷는 모습만 봐도”…‘만성폐쇄성폐질환’ 사망 위험 알 수 있다 | https://n.news.naver.com/article/662/0000110676?ntype=RANKING
-농민신문 5위 | 은퇴부부 적정 연금액 ‘월 374만원’…실수령은 겨우 ‘이만큼’ | https://n.news.naver.com/article/662/0000110679?ntype=RANKING
-연합뉴스TV 1위 | '집회서 폭행' 한동훈 "전 괜찮다…민주공화국 지키는 데 힘 모아야" | https://n.news.naver.com/article/422/0000936608?ntype=RANKING
-연합뉴스TV 2위 | "혼내지 말고 빵 사주세요"…스무살 알바생 울린 '진짜 어른들' [씬속뉴스] | https://n.news.naver.com/article/422/0000936558?ntype=RANKING
-연합뉴스TV 3위 | '모두의 AI'라더니…최태원 이혼 검열 논란 | https://n.news.naver.com/article/422/0000936573?ntype=RANKING
-연합뉴스TV 4위 | [날씨] 수~목 전국 비…강원 산지 또 폭설 | https://n.news.naver.com/article/422/0000936626?ntype=RANKING
-연합뉴스TV 5위 | 외국인 2조 매도 폭탄…코스피 5,000선 턱걸이 | https://n.news.naver.com/article/422/0000936625?ntype=RANKING
-한겨레 1위 | 한동훈, 에코백 맞고 넘어져…경찰, 70대 여성 ‘폭행 혐의’로 수사 | https://n.news.naver.com/article/028/0002837046?ntype=RANKING
-한겨레 2위 | [단독] 2030 여성, 비만율 가장 낮은데…위고비·마운자로 처방 1위 | https://n.news.naver.com/article/028/0002837040?ntype=RANKING
-한겨레 3위 | 인사 독주…흔들리는 ‘광장 시민들’ | https://n.news.naver.com/article/028/0002837047?ntype=RANKING
-한겨레 4위 | ‘시동 켜려면 71만원 내라’…현실로 다가온 ‘자동차 랜섬웨어’ | https://n.news.naver.com/article/028/0002836829?ntype=RANKING
-한겨레 5위 | 이 대통령 “G20 다시 위대하게” 띄우자…트럼프 “베리 나이스” 화답 | https://n.news.naver.com/article/028/0002837043?ntype=RANKING
-연합뉴스 1위 | 대법원장 탄핵소추에 법관 "유감"…대학생들은 거리서 시국선언(종합) | https://n.news.naver.com/article/001/0016501209?ntype=RANKING
-연합뉴스 2위 | 서울 시내버스 8중 추돌 1명 사망…30대 기사 "브레이크 미작동"(종합2보) | https://n.news.naver.com/article/001/0016500673?ntype=RANKING
-연합뉴스 3위 | '쌍방울 대북송금' 이화영 성탄절 가석방 제외…형기 요건 미달 | https://n.news.naver.com/article/001/0016501262?ntype=RANKING
-연합뉴스 4위 | '집회서 폭행' 한동훈 "전 괜찮다…민주공화국 수호 힘모을 때" | https://n.news.naver.com/article/001/0016501247?ntype=RANKING
-연합뉴스 5위 | "기절시켰다면"…납치 못하고 살해, 범행 곱씹은 장윤기 | https://n.news.naver.com/article/001/0016499987?ntype=RANKING
-한국경제TV 1위 | "불륜 증거까지 제출"…송은이 '157억 사옥' 카페서 무슨 일이 | https://n.news.naver.com/article/215/0001276332?ntype=RANKING
-한국경제TV 2위 | 하정우·차정원 '신혼집'에 쏠린 눈…100평 넘는 '120억' 고급빌라? | https://n.news.naver.com/article/215/0001276342?ntype=RANKING
-한국경제TV 3위 | "주식으로 대박은커녕"…개미들 결국 눈 돌린 곳 | https://n.news.naver.com/article/215/0001276347?ntype=RANKING
-한국경제TV 4위 | 이혜영 사과 요구했지만…이상민 "내 빚은 내가 갚았다" | https://n.news.naver.com/article/215/0001276288?ntype=RANKING
-한국경제TV 5위 | 내일 또 오른다…석 달 새 0.56%p '껑충' | https://n.news.naver.com/article/215/0001276314?ntype=RANKING
-조선비즈 1위 | 집회서 날아든 물체 맞은 한동훈 “괜찮다…민주당 폭정 지킬 힘 모을 때” | https://n.news.naver.com/article/366/0001211894?ntype=RANKING
-조선비즈 2위 | 오세훈, 조희대 탄핵에 “국힘 소속 광역단체장과 입장 발표 조율 중” | https://n.news.naver.com/article/366/0001211893?ntype=RANKING
-조선비즈 3위 | 신장식, 한준호 임명 두고 “대통령이 우리 얘기 듣고 있나 의문 갖게 돼” | https://n.news.naver.com/article/366/0001211874?ntype=RANKING
-조선비즈 4위 | 이화영, 형기 요건 미달로 성탄절 가석방 제외… “요건 충족” 반발 | https://n.news.naver.com/article/366/0001211895?ntype=RANKING
-조선비즈 5위 | 법무부, ‘대북 송금 수사’ 박상용 검사 면직 처분 | https://n.news.naver.com/article/366/0001211861?ntype=RANKING
-매일경제 1위 | “사실상 한국에서 저희만 만듭니다”…명품업계서 러브콜 잇따르는 이도 | https://n.news.naver.com/article/009/0005778264?ntype=RANKING
-매일경제 2위 | “혼인신고 마쳤다”…인기 걸그룹 출신女, 9세 연하 日프로야구 선수와 결혼 | https://n.news.naver.com/article/009/0005778201?ntype=RANKING
-매일경제 3위 | “대통령도 죄지으면 감옥 가자더니”…김은혜, 李 재판 재개법 발의 | https://n.news.naver.com/article/009/0005778199?ntype=RANKING
-매일경제 4위 | 송은이 ‘157억 사옥’서 무슨 일이…“불륜 소송에 CCTV 제출” | https://n.news.naver.com/article/009/0005777885?ntype=RANKING
-매일경제 5위 | 작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증 | https://n.news.naver.com/article/009/0005778381?ntype=RANKING
-MBN 1위 | 손님 옷에 음료 쏟은 알바생…"혼내지 마시고요" 위로에 '울컥' | https://n.news.naver.com/article/057/0001982795?ntype=RANKING
-MBN 2위 | "윤석열 8대 0 설득" 발언 논란…문형배 "정치권 헌재 간섭 부담 말한 것" | https://n.news.naver.com/article/057/0001982812?ntype=RANKING
-MBN 3위 | [단독] 정상 혈관 찔러 숨졌는데…"과실 없다" 버티는 대학병원 | https://n.news.naver.com/article/057/0001982819?ntype=RANKING
-MBN 4위 | 김혜경 여사, 멜라니아 주최 행사서 나란히 투샷 | https://n.news.naver.com/article/057/0001982728?ntype=RANKING
-MBN 5위 | "지켜봐 달라"…한준호 감싸는 여권서도 우려 목소리 | https://n.news.naver.com/article/057/0001982806?ntype=RANKING
-세계일보 1위 | 혈압 낮추려고 국물까지 남겼는데…밥 대신 먹던 아침 메뉴가 복병이었다 | https://n.news.naver.com/article/022/0004183055?ntype=RANKING
-세계일보 2위 | 세금 2억 안 내더니 빨래바구니엔 5000만원…외제차 견인하자 완납 [수민이가 화났어요] | https://n.news.naver.com/article/022/0004183208?ntype=RANKING
-세계일보 3위 | 曺 탄핵 규탄 집회 참석한 한동훈...70대 여성이 던진 물건 맞아 '봉변' | https://n.news.naver.com/article/022/0004183322?ntype=RANKING
-세계일보 4위 | 17만원대 삼성전자…증권가는 매수, 최악 땐 4만원이라는 전문가 왜? | https://n.news.naver.com/article/022/0004183050?ntype=RANKING
-세계일보 5위 | 중수청·경찰 지휘 장관이 피고발인 신분… ‘수사 독립’ 우려 확산 [曺 탄핵·韓 임명 ‘들끓는 민심’] | https://n.news.naver.com/article/022/0004183291?ntype=RANKING
-코리아중앙데일리 1위 | Lee pledges to 'make G20 great again' at Trump-hosted Miami summit | https://n.news.naver.com/article/640/0000098243?ntype=RANKING
-코리아중앙데일리 2위 | Kim Jong-un visits nuclear weapons base in apparent show of resolve ahead of U.S.-China summit | https://n.news.naver.com/article/640/0000098242?ntype=RANKING
-코리아중앙데일리 3위 | Korea's EV market is booming &#8212; but not for domestic automakers | https://n.news.naver.com/article/640/0000098198?ntype=RANKING
-코리아중앙데일리 4위 | BOK holds 2% inflation target, signals prolonged monetary tightening | https://n.news.naver.com/article/640/0000098232?ntype=RANKING
-코리아중앙데일리 5위 | Why Lee went all-in on his Han Jun-ho gamble | https://n.news.naver.com/article/640/0000098231?ntype=RANKING
-국민일보 1위 | 서울대 교수 출신 거문고 명인 등 성범죄 가해자 3인 이력 공개 | https://n.news.naver.com/article/005/0001891351?ntype=RANKING
-국민일보 2위 | 국힘 “대통령이 국민에 전쟁 선포”… 강남서 출퇴근길 여론전 | https://n.news.naver.com/article/005/0001891439?ntype=RANKING
-국민일보 3위 | “시국선언문 복붙·경위 의심” 민심 동떨어진 민주당, 황당한 국민 | https://n.news.naver.com/article/005/0001891420?ntype=RANKING
-국민일보 4위 | 김어준의 ‘딴지그룹’…마포구 145억 땅 전액 현금 매입? | https://n.news.naver.com/article/005/0001891298?ntype=RANKING
-국민일보 5위 | 서울 영등포서 시내버스 다중 추돌…1명 사망 | https://n.news.naver.com/article/005/0001891350?ntype=RANKING
-강원도민일보 1위 | 내일 새벽부터 전국에 눈 또는 비...강원북부산지 최고 15㎝ 눈 더 쌓여 | https://n.news.naver.com/article/654/0000217246?ntype=RANKING
-강원도민일보 2위 | [속보] '출입 제한 갈등' 강남 아파트 앞서 배달기사 분신 소동 | https://n.news.naver.com/article/654/0000217161?ntype=RANKING
-강원도민일보 3위 | 한동훈, 조희대 탄핵 추진 규탄 집회서 시민이 던진 물체에 얼굴 맞아 | https://n.news.naver.com/article/654/0000217252?ntype=RANKING
-강원도민일보 4위 | 속초 대포항 인근서 승합차에 치인 18세 남성 의식불명 | https://n.news.naver.com/article/654/0000217248?ntype=RANKING
-강원도민일보 5위 | [속보] '학력 누락 논란' 한준호 행안부 장관, 임명 전날 모교 찾아 사과 | https://n.news.naver.com/article/654/0000217141?ntype=RANKING
-kbc광주방송 1위 | 스쿨존 횡단보도 건너던 7살 초등생, 45인승 통근버스에 치여 숨져 | https://n.news.naver.com/article/660/0000123696?ntype=RANKING
-kbc광주방송 2위 | 한동훈, 대법원장 탄핵 규탄집회서 '봉변'…경찰, 물체 던진 70대 여성 신병 확보 | https://n.news.naver.com/article/660/0000123682?ntype=RANKING
-kbc광주방송 3위 | 7년간 치매 남편 간병하다 살해한 80대 아내…징역 5년 확정 | https://n.news.naver.com/article/660/0000123684?ntype=RANKING
-kbc광주방송 4위 | 삼성·SK 요청에 '호남권 반도체 국가산단' 75% 확대...438만평 규모로 조성 | https://n.news.naver.com/article/660/0000123686?ntype=RANKING
-kbc광주방송 5위 | 술자리서 흉기 휘둘러 여성 2명 살해한 50대 구속…"죽을죄를 지었다" | https://n.news.naver.com/article/660/0000123685?ntype=RANKING
-헤럴드경제 1위 | “재산 1257억 신고하더니” 안철수, 1년만에 5000억 부자됐다…안랩 주가 폭등 | https://n.news.naver.com/article/016/0002737154?ntype=RANKING
-헤럴드경제 2위 | “이건 정말 심했다” 420만→200만, 105만원까지…널뛰는 SK하이닉스 증권가 목표주가 [투자360] | https://n.news.naver.com/article/016/0002737427?ntype=RANKING
-헤럴드경제 3위 | ‘호화생활’ 유튜버, 세금 10억 안 내고 버티더니…집에 ‘2억 시계’ 등 명품 수십점 빽빽 | https://n.news.naver.com/article/016/0002737304?ntype=RANKING
-헤럴드경제 4위 | ‘믿었던 SK하이닉스마저’ 진짜 난리났다…자사주 매입 종료, 이젠 누가 사나 [투자360] | https://n.news.naver.com/article/016/0002737413?ntype=RANKING
-헤럴드경제 5위 | 김희애, ‘청담동 건물주’ 등극…119억에 산 주차장 부지 ‘500억 빌딩’ 변신 | https://n.news.naver.com/article/016/0002737455?ntype=RANKING
-TV조선 1위 | 진중권 "이재명, 급하니까 막 나가…대로에서 노상방변 중" | https://n.news.naver.com/article/448/0000657611?ntype=RANKING
-TV조선 2위 | '문형배 '尹파면 8대0 설득' 논란 커지자 "진의 왜곡"…野 "김상환도 회피해야" | https://n.news.naver.com/article/448/0000657618?ntype=RANKING
-TV조선 3위 | 교내 대자보 넘어 거리로 나온 대학생들…탄핵 '찬반' 맞불 집회도 | https://n.news.naver.com/article/448/0000657621?ntype=RANKING
-TV조선 4위 | 탄핵 반대 집회 간 한동훈 '봉변'…집회 끝난 뒤 현장 떠나 | https://n.news.naver.com/article/448/0000657631?ntype=RANKING
-TV조선 5위 | 임명 전날 '학력 누락' 모교 찾은 한준호…사과에도 수사 검토 계속 | https://n.news.naver.com/article/448/0000657616?ntype=RANKING
-헬스조선 1위 | “췌장 망가뜨리고 살찌운다”… 내과 의사가 ‘먹지 말라’는 음식 | https://n.news.naver.com/article/346/0000120372?ntype=RANKING
-헬스조선 2위 | 떡볶이 먹고픈데 살찔까 걱정될 때, ‘이것’ 넣고 푹 끓여라 | https://n.news.naver.com/article/346/0000120427?ntype=RANKING
-헬스조선 3위 | 어느 날 생긴 귀 통증, 알고 보니 ‘구강암’… “입 냄새 없애려 먹은 ‘열매’가 원인” | https://n.news.naver.com/article/346/0000120428?ntype=RANKING
-헬스조선 4위 | “의외의 다이어트 비법”… 70kg 감량 박수지가 실천하는 ‘습관’ | https://n.news.naver.com/article/346/0000120373?ntype=RANKING
-헬스조선 5위 | “손 소독제만 믿었다가 낭패”… 노로바이러스 막는 건 ‘비누 30초’ | https://n.news.naver.com/article/346/0000120429?ntype=RANKING
-부산일보 1위 | "내 노력만 바보 같다"… 탄핵·장관 임명에 멍든 '공정' | https://n.news.naver.com/article/082/0001412006?ntype=RANKING
-부산일보 2위 | '집회서 폭행 당한' 한동훈 "전 괜찮다…학생들의 결연한 의기에 집중해달라" | https://n.news.naver.com/article/082/0001412009?ntype=RANKING
-부산일보 3위 | [단독] 사하 ~ 금정구 대심도 고속도 뚫린다 | https://n.news.naver.com/article/082/0001412002?ntype=RANKING
-부산일보 4위 | ‘민심 역주행’ 한준호 임명 강행…李 지지율 ‘최악’ 가나 | https://n.news.naver.com/article/082/0001411962?ntype=RANKING
-부산일보 5위 | 대학가 시국선언 “경위 의심된다”…분노 기름 붓는 與 강경파 | https://n.news.naver.com/article/082/0001411941?ntype=RANKING
-미디어오늘 1위 | 법무부 "박상용 검사 면직 맞다" 朴 "李범죄 면죄부 목표" | https://n.news.naver.com/article/006/0000139290?ntype=RANKING
-미디어오늘 2위 | 홈즈를 취재하러 간 감독은 어쩌다 '감겨버렸나' | https://n.news.naver.com/article/006/0000139288?ntype=RANKING
-미디어오늘 3위 | 지상파 3사, 100년 만에 첫 여성 보도국장 "끝 아닌 출발선" | https://n.news.naver.com/article/006/0000139286?ntype=RANKING
-미디어오늘 4위 | YTN, 조직개편 놓고 노사 충돌…노조, 양상우 의장 노동청 진정까지 | https://n.news.naver.com/article/006/0000139291?ntype=RANKING
-미디어오늘 5위 | 김동아 '유튜브에 시국선언 복붙' 언론탓…"대학생 폄훼" 본인 답변은 | https://n.news.naver.com/article/006/0000139285?ntype=RANKING
-시사저널 1위 | '조희대 탄핵 반대' 집회서 봉변당한 한동훈 "괜찮습니다!" | https://n.news.naver.com/article/586/0000144440?ntype=RANKING
-시사저널 2위 | 진중권 "독재자 자리에 앉은 민주당…국정운영 원리는 '李 공소취소'" | https://n.news.naver.com/article/586/0000144444?ntype=RANKING
-시사저널 3위 | "기절시켰더라면"…여고생 납치 실패하자 범행 곱씹은 장윤기 | https://n.news.naver.com/article/586/0000144396?ntype=RANKING
-시사저널 4위 | '기습 방문' 아니었다…피습당한 한동훈 "주최 측과 사전 소통했다" | https://n.news.naver.com/article/586/0000144442?ntype=RANKING
-시사저널 5위 | 왜 청년들은 '안티 민주당'을 외치나 | https://n.news.naver.com/article/586/0000144441?ntype=RANKING
-대전일보 1위 | '쌍방울 대북송금' 이화영, 성탄절 가석방 심사 제외… 형기 요건 미충족 | https://n.news.naver.com/article/656/0000195652?ntype=RANKING
-대전일보 2위 | '모두의 AI'에 '이재명' 묻자… 국힘 "답변 자체를 거부" | https://n.news.naver.com/article/656/0000195617?ntype=RANKING
-대전일보 3위 | 제천 상가 건물서 80대 남성 엘리베이터에 깔려… 심정지 상태 이송 | https://n.news.naver.com/article/656/0000195567?ntype=RANKING
-대전일보 4위 | 한동훈, "민주당 폭정으로부터 민주공화국 지키는데 힘 모을 때" | https://n.news.naver.com/article/656/0000195649?ntype=RANKING
-대전일보 5위 | 대전 독감 의심환자 전 연령층 전국 평균 상회…고령층도 확산 | https://n.news.naver.com/article/656/0000195632?ntype=RANKING
-문화일보 1위 | [속보]한동훈 영남대서 봉변…얼굴에 핫팩 맞고 주저앉아 | https://n.news.naver.com/article/021/0002840282?ntype=RANKING
-문화일보 2위 | 50만 뷰 ‘미모’ 영어강사, 성형의혹에 한 말 | https://n.news.naver.com/article/021/0002840275?ntype=RANKING
-문화일보 3위 | 지금?…맥쿼리 “코스피 5000선 매력적, 삼전 44만·닉스 360만 간다” | https://n.news.naver.com/article/021/0002840290?ntype=RANKING
-문화일보 4위 | 李대통령 “G20을 다시 위대하게”하자 트럼프의 반응이…MAGA 빗댄 발언에 “베리 나이스” | https://n.news.naver.com/article/021/0002840125?ntype=RANKING
-문화일보 5위 | [속보]경찰, 한동훈 얼굴에 핫팩 던진 여성 신병확보…韓 “전 괜찮다” | https://n.news.naver.com/article/021/0002840283?ntype=RANKING
-오마이뉴스 1위 | 여친 지인 2명 살해 50대 "우발적 범행, 죽을 죄 지어" | https://n.news.naver.com/article/047/0002539561?ntype=RANKING
-오마이뉴스 2위 | '12.3은 내란인가' 답변 거부한 에이닷올, 1시간 뒤엔 달라졌다 | https://n.news.naver.com/article/047/0002539649?ntype=RANKING
-오마이뉴스 3위 | 결혼 자금 마련 위해 음식물쓰레기 운반하다... 어느 예비신랑의 죽음 | https://n.news.naver.com/article/047/0002539658?ntype=RANKING
-오마이뉴스 4위 | 입학준비금, 체육복 구입비, 체험학습비 지원 사라지나? | https://n.news.naver.com/article/047/0002539657?ntype=RANKING
-오마이뉴스 5위 | '대북송금 수사' 박상용 검사, 결국 면직 의결 | https://n.news.naver.com/article/047/0002539664?ntype=RANKING
-데일리안 1위 | 영양제, 많이 먹으면 좋은 줄 알았는데…이 장기에는 치명적 [김효경의 데일리 헬스] | https://n.news.naver.com/article/119/0003166342?ntype=RANKING
-데일리안 2위 | ‘아마존의 수호자’ 라오니 족장 별세…브라질, 사흘간 국가 애도 | https://n.news.naver.com/article/119/0003166798?ntype=RANKING
-데일리안 3위 | 영남대 집회 참석한 한동훈, 피습에 "폭행 아닌 학생들 의기에 집중해달라" | https://n.news.naver.com/article/119/0003166823?ntype=RANKING
-데일리안 4위 | 샤워실서 발견된 수상한 펜...불법 촬영 사진만 163장, 범인은? | https://n.news.naver.com/article/119/0003166637?ntype=RANKING
-데일리안 5위 | 주호영 "내년 8월은 늦다"…장동혁 체제 흔들며 '비대위론' 점화 | https://n.news.naver.com/article/119/0003166812?ntype=RANKING
-매일신문 1위 | "언니도 데려와" 여중생 4명과 성관계한 최영중…징역 15년 구형 | https://n.news.naver.com/article/088/0001046094?ntype=RANKING
-매일신문 2위 | '퍽' 맞은 한동훈 감싼 배현진…머리 '17번' 가격 당했던 악몽 소환 | https://n.news.naver.com/article/088/0001046101?ntype=RANKING
-매일신문 3위 | [단독]"평생 따까리로 살아라"…상주 중1생의 동급생 흉기위협 상습 괴롭힘 | https://n.news.naver.com/article/088/0001045990?ntype=RANKING
-매일신문 4위 | 영남대 총학생회 "특정 정치인 초청한 적 없다"…한동훈 입장 반박 | https://n.news.naver.com/article/088/0001046104?ntype=RANKING
-매일신문 5위 | 한준호 취임 첫날 공무원노조 "일선 공무원엔 엄격한 도덕성 요구, 고위공직자는?" | https://n.news.naver.com/article/088/0001046095?ntype=RANKING
-뉴스타파 1위 | ‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹&#9328; '쪼개진 기소와 협조자 봐주기' | https://n.news.naver.com/article/607/0000003642?ntype=RANKING
-뉴스타파 2위 | [다큐 뉴스타파] 만일 당신이 범죄피해자가 된다면 | https://n.news.naver.com/article/607/0000003641?ntype=RANKING
-CJB청주방송 1위 | 한동훈에 에코백 '퍽' "범인은 70대 여성"...경찰, 신병 확보 | https://n.news.naver.com/article/655/0000033949?ntype=RANKING
-CJB청주방송 2위 | '미성년자 성매수' 최영중, 15년 중형 구형 | https://n.news.naver.com/article/655/0000033953?ntype=RANKING
-CJB청주방송 3위 | 與 김동아, 대학가 시국선언 '복붙' 발언 논란 일자 "폄훼하려는 뜻 없었어" | https://n.news.naver.com/article/655/0000033948?ntype=RANKING
-CJB청주방송 4위 | “왜 몇 층 간다고 얘기 안 해요?”...아파트에 사시면 안 되는 성격 | https://n.news.naver.com/article/655/0000033931?ntype=RANKING
-CJB청주방송 5위 | "李 대통령 출국 전 한준호 빨리 처리하랬나"… 주진우 "오전 9시 이례적 행안위, 강행 저의가 뭔가" | https://n.news.naver.com/article/655/0000033933?ntype=RANKING
-블로터 1위 | 현대차, 베트남 산골마을까지 뻗었다…'일본차 텃밭' 뚫은 저력[현장+] | https://n.news.naver.com/article/293/0000094828?ntype=RANKING
-블로터 2위 | [위메이드 메가딜]⑥ 경영권 교체 임박…이사회 절반 中 게임사 출신 | https://n.news.naver.com/article/293/0000094829?ntype=RANKING
-블로터 3위 | 합병 선 그은 카카오게임즈, '자본잠식' 라인게임즈 지분 40% 품는 이유 | https://n.news.naver.com/article/293/0000094827?ntype=RANKING
-블로터 4위 | 삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은 | https://n.news.naver.com/article/293/0000094788?ntype=RANKING
-블로터 5위 | [모두의 AI] '전화 걸고 KTX 예매까지'…SKT·KT 서비스 써보니 | https://n.news.naver.com/article/293/0000094832?ntype=RANKING
-프레시안 1위 | '저를 못 믿나' 논란에 문형배 "헌재 믿고 판단 기다려야 한다는 뜻" | https://n.news.naver.com/article/002/0002470532?ntype=RANKING
-프레시안 2위 | 조국혁신당 "'형님, 한준호입니다'? 제일 먼저 호명했어야 할 분은 '국민'" | https://n.news.naver.com/article/002/0002470523?ntype=RANKING
-프레시안 3위 | [속보] '이재명 재판재개法' 발의 김은혜 "재판받고 감옥 가자"…통과 가능성은 0% | https://n.news.naver.com/article/002/0002470620?ntype=RANKING
-프레시안 4위 | [속보] 홍준표 "대법원장 탄핵·한준호 임명은 오기정치의 정점…오기부리면 파멸" | https://n.news.naver.com/article/002/0002470587?ntype=RANKING
-프레시안 5위 | 국힘, '의원직 총사퇴' 논쟁 계속…"장외투쟁 효과 없어" | https://n.news.naver.com/article/002/0002470648?ntype=RANKING
-SBS Biz 1위 | 李 “한국 주식 싸다"했는데…외국인 3조 폭탄에 5천피 흔들 [집중진단] | https://n.news.naver.com/article/374/0000549553?ntype=RANKING
-SBS Biz 2위 | 10억 어치 명품 와르르…세탁바구니에 돈다발도 '덜미' | https://n.news.naver.com/article/374/0000549549?ntype=RANKING
-SBS Biz 3위 | [글로벌 비즈 브리핑] 모건스탠리 "절호의 매수 기회" 外 | https://n.news.naver.com/article/374/0000549330?ntype=RANKING
-SBS Biz 4위 | 한남동 집 327억·명동 땅 한 평 6억 6천…초고가 주택 보유세 뛴다 | https://n.news.naver.com/article/374/0000549542?ntype=RANKING
-SBS Biz 5위 | '승부수' 엔비디아, 빅테크에 AI칩 '외상으로' | https://n.news.naver.com/article/374/0000549517?ntype=RANKING
-채널A 1위 | 친명도 “실망 넘어 절망”…잇단 지지 철회 | https://n.news.naver.com/article/449/0000370844?ntype=RANKING
-채널A 2위 | “너네 나라로 가”…돌려차기로 응징한 한국계 | https://n.news.naver.com/article/449/0000370862?ntype=RANKING
-채널A 3위 | 목소리 내라던 86세대…시국선언에 ‘당혹’ | https://n.news.naver.com/article/449/0000370850?ntype=RANKING
-채널A 4위 | 한준호, 국무회의 참석…수사받는 장관·경찰청장 나란히 | https://n.news.naver.com/article/449/0000370843?ntype=RANKING
-채널A 5위 | 한동훈, ‘조희대 탄핵’ 규탄 집회 참석했다 봉변당해…날아온 물체 맞고 주저앉아 [현장영상] | https://n.news.naver.com/article/449/0000370874?ntype=RANKING
-한경비즈니스 1위 | “성과급에 주식까지” 삼성 역대급 보상 | https://n.news.naver.com/article/050/0000114561?ntype=RANKING
-한경비즈니스 2위 | 갤럭시 들고 왔는데 폰을 내려놓으라고?…삼성전자의 역발상 | https://n.news.naver.com/article/050/0000114547?ntype=RANKING
-한경비즈니스 3위 | "고2 애 때문에 제발…" 4.2억→7.5억 뛴 전셋값에 오열한 세입자 누리꾼 갑론을박 [블라블라] | https://n.news.naver.com/article/050/0000114553?ntype=RANKING
-한경비즈니스 4위 | 올리브영 밀어내고 1위… 구직자들이 꼽은 ‘꿈의 직장’ | https://n.news.naver.com/article/050/0000114532?ntype=RANKING
-한경비즈니스 5위 | 코스피 5000선도 불안한데…외국계 증권사 “내년 코스피 최대 1만” | https://n.news.naver.com/article/050/0000114555?ntype=RANKING
-아이뉴스24 1위 | "이제 판다 데려오지 말아라"…루이·후이 중국행에 쏟아진 비판 | https://n.news.naver.com/article/031/0001084327?ntype=RANKING
-아이뉴스24 2위 | "죽을죄 졌다"…술 먹다 여친 지인 2명 살해한 50대男 구속 | https://n.news.naver.com/article/031/0001084339?ntype=RANKING
-아이뉴스24 3위 | 박채근 피클 대표 "한 사람이 여러 AI 에이전트 쓸지 회의적" | https://n.news.naver.com/article/031/0001084206?ntype=RANKING
-아이뉴스24 4위 | [속보] 유리창 깨고 대전 고교 교무실 침입·도주한 피의자 검거 | https://n.news.naver.com/article/031/0001084081?ntype=RANKING
-아이뉴스24 5위 | 한동훈, 집회에서 날아든 물체에 얼굴 맞아…70대女 붙잡혀 | https://n.news.naver.com/article/031/0001084333?ntype=RANKING
-지디넷코리아 1위 | ‘GTA6’ 특정 업적 달성하면 계정 정지…MS, 제재 해제 착수 | https://n.news.naver.com/article/092/0002449574?ntype=RANKING
-지디넷코리아 2위 | '배달 오토바이 출입 금지' 청담르엘서 라이더 분신 시도…노조, 인권위 진정 예고 | https://n.news.naver.com/article/092/0002449718?ntype=RANKING
-지디넷코리아 3위 | 딸기 9톤 팔렸다…트레이더스 의정부점, 나흘간 10만명 다녀가 | https://n.news.naver.com/article/092/0002449623?ntype=RANKING
-지디넷코리아 4위 | "카카오페이로 결제할까요?"… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다 | https://n.news.naver.com/article/092/0002449705?ntype=RANKING
-지디넷코리아 5위 | 갤럭시S27 프로, 울트라 모델과 다른 디자인 적용되나 | https://n.news.naver.com/article/092/0002449554?ntype=RANKING
-경기일보 1위 | ‘통 큰 산타’ 이재용…크리스마스이브에 기본급 300% 쏜다 | https://n.news.naver.com/article/666/0000136846?ntype=RANKING
-경기일보 2위 | 스쿨존서 45인승 통근버스가 7세 초등생 들이받아…끝내 사망 | https://n.news.naver.com/article/666/0000136843?ntype=RANKING
-경기일보 3위 | 한준호 감싸던 박지원 “숨소리하고 이름 외에는 다 거짓말 아니냐” | https://n.news.naver.com/article/666/0000136845?ntype=RANKING
-경기일보 4위 | ‘재산 1위’ 국회의원 안철수, 얼마나 더 부자 됐나…1년 새 4천억원 넘게 불어 | https://n.news.naver.com/article/666/0000136836?ntype=RANKING
-경기일보 5위 | “배신자” “왜 왔냐” 집회서 얼굴 맞은 한동훈…70대 여성 혐의 인정 | https://n.news.naver.com/article/666/0000136805?ntype=RANKING
-대구MBC 1위 | 홍준표 "대법원장 탄핵, 한준호 임명 오기정치의 정점"…"오기부리면 파멸" | https://n.news.naver.com/article/657/0000058548?ntype=RANKING
-대구MBC 2위 | 차규근 조국혁신당 대구시당위원장, 민주당에 대구 3개 현안 건의 | https://n.news.naver.com/article/657/0000058550?ntype=RANKING
-대구MBC 3위 | "배신자" 항의 속 한동훈 봉변…탄핵 반발 확산 | https://n.news.naver.com/article/657/0000058560?ntype=RANKING
-대구MBC 4위 | 윤석열 '명태균 무상 여론조사 혐의' 대법원 12월 24일 선고 | https://n.news.naver.com/article/657/0000058552?ntype=RANKING
-대구MBC 5위 | 국힘 대구시의원들, 대법원장 탄핵 소추 규탄 성명 | https://n.news.naver.com/article/657/0000058543?ntype=RANKING
-디지털데일리 1위 | “20분이나 걸었다”…배달 오토바이 막더니 경비 초소까지 세운 청담르엘 | https://n.news.naver.com/article/138/0002252157?ntype=RANKING
-디지털데일리 2위 | “비트코인 6000만원선 턱밑”…달러 강세·中 경기 둔화에 급락 | https://n.news.naver.com/article/138/0002252159?ntype=RANKING
-디지털데일리 3위 | [르포] '인형 뽑기'하듯 동작 가르치면 다음 날 공장 로봇이 '척척' | https://n.news.naver.com/article/138/0002252195?ntype=RANKING
-디지털데일리 4위 | “코스피 5000선 가까스로 지켰다”…외국인 2.8조원 순매도 | https://n.news.naver.com/article/138/0002252193?ntype=RANKING
-디지털데일리 5위 | 4억명 여정 함께한 색동날개…아시아나 38년 비행 마치다 | https://n.news.naver.com/article/138/0002252202?ntype=RANKING
-동아사이언스 1위 | 리튬이온 확산 성능 28.4% 높인 배터리용 젤 전해질 | https://n.news.naver.com/article/584/0000040601?ntype=RANKING
-동아사이언스 2위 | 검은 무늬 없는 야생 판다, 中서 성체로 첫 포착 | https://n.news.naver.com/article/584/0000040599?ntype=RANKING
-동아사이언스 3위 | [의학바이오게시판] "비만약으로 소비되는 마운자로, 당뇨 급여화가 우선" 外 | https://n.news.naver.com/article/584/0000040602?ntype=RANKING
-동아사이언스 4위 | [화보] '스타십' 엔진 불꽃 근접 포착…초고해상도 인간 신경세포 | https://n.news.naver.com/article/584/0000040600?ntype=RANKING
-동아사이언스 5위 | 韓 연구팀, 국내 반도체 공정 기술로 광자 기반 양자컴 칩 개발 | https://n.news.naver.com/article/584/0000040598?ntype=RANKING
-코메디닷컴 1위 | ‘18kg 감량’ 황재균, 하루 세 끼 다 먹었다는데…매 끼 지킨 ‘이 식단’은? | https://n.news.naver.com/article/296/0000108611?ntype=RANKING
-코메디닷컴 2위 | “밥 먹고 10분만 걸어도”…혈당 급상승 막는 돈 안 드는 생활습관 5가지 | https://n.news.naver.com/article/296/0000108619?ntype=RANKING
-코메디닷컴 3위 | ‘9kg 감량’ 박지윤, 주말에 실컷 먹고도 날씬&#8943;뭐 먹었길래? | https://n.news.naver.com/article/296/0000108618?ntype=RANKING
-코메디닷컴 4위 | “자다가 일어나 펑펑 울었다”…한승연 괴롭힌 ‘이 질환’, 무슨 일? | https://n.news.naver.com/article/296/0000108616?ntype=RANKING
-코메디닷컴 5위 | “살과 부기 쏙쏙 빠진다”… 의사가 극찬한 ‘최고의 음식 조합’ | https://n.news.naver.com/article/296/0000108642?ntype=RANKING
-더스쿠프 1위 | AI의 인류 멸종법은 안락사? 앤트로픽 CEO의 낙관과 캐나다의 비관 | https://n.news.naver.com/article/665/0000008781?ntype=RANKING
-더스쿠프 2위 | 금·부동산·석윳값 왜 거꾸로 가나… '인플레 방어자산'의 배신 | https://n.news.naver.com/article/665/0000008776?ntype=RANKING
-더스쿠프 3위 | 유독 비싼 한강공원 편의점… 상인의 장삿속만 문제일까 | https://n.news.naver.com/article/665/0000008778?ntype=RANKING
-더스쿠프 4위 | 10대 음주율 확 줄었지만… 술 마시는 아이들은 더 마셨다 [추적+] | https://n.news.naver.com/article/665/0000008780?ntype=RANKING
-더스쿠프 5위 | 외국인과 결혼한 게 불이익?…지원금 사각지대 없앤다 | https://n.news.naver.com/article/665/0000008777?ntype=RANKING
-더팩트 1위 | 세금 안내려다 아파트 현관문 뜯긴 망신살 부부 | https://n.news.naver.com/article/629/0000561913?ntype=RANKING
-더팩트 2위 | "100만원 넘던 금 한 돈이 50만원대로"…폭락한 금값, 내년 반등할까 | https://n.news.naver.com/article/629/0000561866?ntype=RANKING
-더팩트 3위 | 용인서 태어난 쌍둥이 판다 루이바오·후이바오, 중국으로 떠나 | https://n.news.naver.com/article/629/0000561856?ntype=RANKING
-더팩트 4위 | [전세의 역습] "6억 들고 갈 곳 없다"…2000가구 이주 앞둔 개포 | https://n.news.naver.com/article/629/0000561637?ntype=RANKING
-더팩트 5위 | '배달 오토바이 금지' 청담동 아파트서 50대 기사 분신 시도 | https://n.news.naver.com/article/629/0000561912?ntype=RANKING
-전주MBC 1위 | '원광보건대 누락' 한준호, 임명 전날 모교 찾아 '사과' | https://n.news.naver.com/article/659/0000049573?ntype=RANKING
-전주MBC 2위 | '통합 무산에 버스요금까지?'.. 11년 된 약속 '흔들' | https://n.news.naver.com/article/659/0000049597?ntype=RANKING
-전주MBC 3위 | 국힘 "이 대통령, 국민 버리고 측근 지켰다" | https://n.news.naver.com/article/659/0000049578?ntype=RANKING
-전주MBC 4위 | "대통령님, 전북은 왜 못살까요".. '농협중앙회' 전북 와야 | https://n.news.naver.com/article/659/0000049599?ntype=RANKING
-전주MBC 5위 | "수확할 만하면 비".. 이상기후에 겨울 작물 '직격탄' | https://n.news.naver.com/article/659/0000049565?ntype=RANKING
-코리아헤럴드 1위 | Can K-pop idols choose their own friends? | https://n.news.naver.com/article/044/0000293459?ntype=RANKING
-코리아헤럴드 2위 | Sleep longer, eat better, relax harder: The age of maxxing | https://n.news.naver.com/article/044/0000293454?ntype=RANKING
-코리아헤럴드 3위 | [Exclusive] Brokerage MTS usage plunges by up to 41% from peak as Kospi retreats | https://n.news.naver.com/article/044/0000293463?ntype=RANKING
+### 네이버 많이 본 뉴스 (언론사별 순위) (412개)
+한국경제 1위 | "친구 거짓말에 '너 한준호냐'"…아이들 농담에 학부모 탄식 [영상] | https://n.news.naver.com/article/015/0005366428?ntype=RANKING
+한국경제 2위 | '연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다 | https://n.news.naver.com/article/015/0005366382?ntype=RANKING
+한국경제 3위 | '외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+] | https://n.news.naver.com/article/015/0005366363?ntype=RANKING
+한국경제 4위 | "3배 벌었다" 대박 소문에…1억 넣었다가 '반토막' 비명 [머니팁] | https://n.news.naver.com/article/015/0005366449?ntype=RANKING
+한국경제 5위 | 94세 의사 남편·38세 아내 사연에…"잔인하다" 비판 쏟아진 이유 [이거 봤어?] | https://n.news.naver.com/article/015/0005366358?ntype=RANKING
+중앙일보 1위 | “40억 어떻게 오간 건지 밝혀라” 이상민, 이혜영에 재차 반박 | https://n.news.naver.com/article/025/0003573050?ntype=RANKING
+중앙일보 2위 | “내 마누라가 그리 잘못했냐!” 尹 폭발시킨 한동훈의 세 조건 | https://n.news.naver.com/article/025/0003572842?ntype=RANKING
+중앙일보 3위 | 신도들 탈의 장면이 그대로…교회서 충전 중이던 태블릿 정체 | https://n.news.naver.com/article/025/0003573003?ntype=RANKING
+중앙일보 4위 | “대학가 시국선언 복붙” 발언 역풍…민주당, 결국 “사과 드린다” | https://n.news.naver.com/article/025/0003572975?ntype=RANKING
+중앙일보 5위 | 피 터지게 싸우던 여야, 연봉 ‘셀프 인상’…1억6540만원 된다 | https://n.news.naver.com/article/025/0003573055?ntype=RANKING
+강원도민일보 1위 | [속보] 한동훈 의원 얼굴에 에코백 휘두른 70대 여성 입건 | https://n.news.naver.com/article/654/0000217395?ntype=RANKING
+강원도민일보 2위 | "부모와 관계 끊고 AI에 의존하도록 부추겨"…미국 학부모, 구글 상대 소송 | https://n.news.naver.com/article/654/0000217487?ntype=RANKING
+강원도민일보 3위 | [속보] 합참 "북한, 서해상으로 미상 발사체 발사"…엿새 만에 또 쐈다 | https://n.news.naver.com/article/654/0000217518?ntype=RANKING
+강원도민일보 4위 | 외인, 삼전·닉스 2조4779억원 던지고…반도체 ETF 사들여 | https://n.news.naver.com/article/654/0000217503?ntype=RANKING
+강원도민일보 5위 | [속보] 국힘, '한준호 방지법' 추진…"청문회 위증 형사처벌" | https://n.news.naver.com/article/654/0000217469?ntype=RANKING
+아시아경제 1위 | 삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일 | https://n.news.naver.com/article/277/0005857312?ntype=RANKING
+아시아경제 2위 | "깨끗한 구두 한 켤레도 없나"…G20서 총리 부인 발끝에 쏠린 시선 | https://n.news.naver.com/article/277/0005857180?ntype=RANKING
+아시아경제 3위 | "혼자 다녀도 괜찮아, 한국보다 밤길 안전하다"…'살인율 1위'국가의 반전 | https://n.news.naver.com/article/277/0005857161?ntype=RANKING
+아시아경제 4위 | "부모님 세대 얘기인 줄 알았는데"…소리 없이 2030까지 파고든 '이 병' | https://n.news.naver.com/article/277/0005856898?ntype=RANKING
+아시아경제 5위 | "이 맛에 전기장판 못 끊지"…밤새 켜놓고 잤다간 날벼락, 무슨 일 | https://n.news.naver.com/article/277/0005857109?ntype=RANKING
+시사저널 1위 | 한준호에 반발해 판 엎은 국민의힘…그 틈에 강금실·임웅순·홍익표는 '무혈입성' 수순 | https://n.news.naver.com/article/586/0000144510?ntype=RANKING
+시사저널 2위 | "李대통령은 얼마나 의연했나"…폭행 당한 한동훈에 與 대변인 쓴소리 | https://n.news.naver.com/article/586/0000144508?ntype=RANKING
+시사저널 3위 | 차기 대선 적합도, 오세훈 홀로 20%대…장동혁·한동훈 2위 접전 [조원씨앤아이] | https://n.news.naver.com/article/586/0000144509?ntype=RANKING
+시사저널 4위 | '모두의 AI' 쏟아지는 비판에 李대통령 "국가 입장에서 보길" | https://n.news.naver.com/article/586/0000144511?ntype=RANKING
+시사저널 5위 | 국힘 장외투쟁 힘 싣는 오세훈 "조희대 탄핵 철회될 때까지 계속해야" | https://n.news.naver.com/article/586/0000144512?ntype=RANKING
+한국일보 1위 | '7년째 공개 열애' 강타·정유미, 결혼설 제기… 왼손 약지 반지 포착 | https://n.news.naver.com/article/469/0000971766?ntype=RANKING
+한국일보 2위 | 상사 '고백 공격'에 퇴사…&#160;성시경 '채령 농담'에 2030이 불편했던 이유 | https://n.news.naver.com/article/469/0000971760?ntype=RANKING
+한국일보 3위 | [단독] '전남광주 장례식장 조폭 난투극' CCTV 훼손·은닉 혐의 조직원 구속 | https://n.news.naver.com/article/469/0000971774?ntype=RANKING
+한국일보 4위 | "성실히 일했는데 면직될 수도"… 박상용 면직 확정에 검사들 '부글부글' | https://n.news.naver.com/article/469/0000971827?ntype=RANKING
+한국일보 5위 | '중수청 지휘' 한준호가 수사 대상이라니…행안부, 권익위에 직무회피 문의 | https://n.news.naver.com/article/469/0000971794?ntype=RANKING
+전자신문 1위 | 지팡이 짚고 치킨 배달 온 79세 노인…한인 여성 모금 열자 1억6000만원 모였다 | https://n.news.naver.com/article/030/0003497503?ntype=RANKING
+전자신문 2위 | [단독] 라벨 떼니 똑같아 보이는 생수…'점유율 40%' 삼다수가 택한 해법은 병뚜껑 | https://n.news.naver.com/article/030/0003497673?ntype=RANKING
+전자신문 3위 | “금고 텅 빌 때까지 기부”…베이조스 전처 스콧, 또 1조4500억 쾌척 | https://n.news.naver.com/article/030/0003497730?ntype=RANKING
+전자신문 4위 | 삼성전자, DX부문 임원 600명 전원 내년 연봉 동결…흑자 전환 총력 | https://n.news.naver.com/article/030/0003497625?ntype=RANKING
+전자신문 5위 | “네 나라로 돌아가” 美 인종차별에…"여기가 내 나라야" 돌려차기 참교육한 한국계 참전군인 | https://n.news.naver.com/article/030/0003497729?ntype=RANKING
+서울경제 1위 | “주식으로 이득 보면 15.4% 양도세… 손실은 평생 이월공제” | https://n.news.naver.com/article/011/0004693486?ntype=RANKING
+서울경제 2위 | 매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히 조심해야 | https://n.news.naver.com/article/011/0004693181?ntype=RANKING
+서울경제 3위 | 외국인들 싹 쓸어갔다…“한국 너무 싸다” 캐리어 끌고 다이소 가더니 | https://n.news.naver.com/article/011/0004693409?ntype=RANKING
+서울경제 4위 | “키 178cm, 연봉 8000만원 남편 원해요”…요즘 미혼남녀 이상형 봤더니 | https://n.news.naver.com/article/011/0004693464?ntype=RANKING
+서울경제 5위 | “중국 여행 취소해야 하나”…학교까지 문 닫고 비행기 830여편 결항, 무슨 일? | https://n.news.naver.com/article/011/0004693277?ntype=RANKING
+MBC 1위 | "압도적 승인 감사" 유럽도 풀었다‥'차 강국 잇단 결단' 국토부는? | https://n.news.naver.com/article/214/0001542554?ntype=RANKING
+MBC 2위 | 비 오는 펜타곤 우산 없이 와락‥"동맹 굳건" 바로 영상 올린 헤그세스 [현장영상] | https://n.news.naver.com/article/214/0001542576?ntype=RANKING
+MBC 3위 | 변호사 없이 AI로 '나홀로 소송'‥대형 보험사 상대 1심 승소 | https://n.news.naver.com/article/214/0001542532?ntype=RANKING
+MBC 4위 | 북한, 엿새 만에 또 탄도미사일 발사‥이번엔 서해상으로 | https://n.news.naver.com/article/214/0001542579?ntype=RANKING
+MBC 5위 | "뭐야 뭐야" 카메라 순간 줌‥멜로니 딸 한글 손편지 '감탄' | https://n.news.naver.com/article/214/0001542503?ntype=RANKING
+SBS 1위 | [단독] 브레이크 작동 안 했다더니…영등포 연쇄추돌 버스 운전자 '페달 오조작' 확인 | https://n.news.naver.com/article/055/0001410976?ntype=RANKING
+SBS 2위 | "맞힌 애들 불려갔다"…연대생들 소름 돋은 '함정 문제' | https://n.news.naver.com/article/055/0001410979?ntype=RANKING
+SBS 3위 | 교회서 충전 중이던 태블릿 정체…신도들 알몸 몰래 촬영 | https://n.news.naver.com/article/055/0001410919?ntype=RANKING
+SBS 4위 | "尹 탄핵 8대0 기여" 뒷얘기 '후폭풍'…문형배 수사 받나 | https://n.news.naver.com/article/055/0001410956?ntype=RANKING
+SBS 5위 | 지인 부부 살해 뒤 판돈 뽑았다…유족 탄식 터진 순간 | https://n.news.naver.com/article/055/0001410952?ntype=RANKING
+JTBC 1위 | 체중 15% 이상 빠진다던 마운자로, 현실은 달랐다…1년 뒤 실제 감량 8%뿐 | https://n.news.naver.com/article/437/0000525833?ntype=RANKING
+JTBC 2위 | "택시 말고 버스 타" 엄마 말에 격분…흉기 깔아놓고 각서 쓰게 한 아들 | https://n.news.naver.com/article/437/0000525877?ntype=RANKING
+JTBC 3위 | "아들! 어디야~" 물었더니…할머니 짐 대신 든 아들 뒷모습이 | https://n.news.naver.com/article/437/0000525807?ntype=RANKING
+JTBC 4위 | "'한준호 방지법' 만든다"...국힘 "청문회서 거짓말하면 위증죄로 처벌" | https://n.news.naver.com/article/437/0000525866?ntype=RANKING
+JTBC 5위 | "옆 단지 아이들 놀이터 금지" vs "그럼 통학로 봉쇄"…치졸한 어른들 | https://n.news.naver.com/article/437/0000525864?ntype=RANKING
+헤럴드경제 1위 | “평생 다 못 쓰는 돈”…노소영 ‘1조3800억 기부설’ 일파만파 | https://n.news.naver.com/article/016/0002737960?ntype=RANKING
+헤럴드경제 2위 | 이혜영이 ‘40억 빚’ 대납?…이진호 “빚 안갚는 조건으로 이혼 ‘합의’, 이상민이 13억 빚 떠안고 지분 양도” 주장 | https://n.news.naver.com/article/016/0002737663?ntype=RANKING
+헤럴드경제 3위 | 둘다 주식으로 천만원 벌었는데…넌 세금 0원, 난 165만원! 왜 이런거야? | https://n.news.naver.com/article/016/0002737954?ntype=RANKING
+헤럴드경제 4위 | “한국은행은 행정기관 아냐”…신현송, 한은 지방 이전에 작심 발언 | https://n.news.naver.com/article/016/0002737935?ntype=RANKING
+헤럴드경제 5위 | “이건 정말 심했다” 420만→200만, 105만원까지…널뛰는 SK하이닉스 증권가 목표주가 [투자360] | https://n.news.naver.com/article/016/0002737427?ntype=RANKING
+조선비즈 1위 | [단독] 최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소 | https://n.news.naver.com/article/366/0001212091?ntype=RANKING
+조선비즈 2위 | “인도인·중국인 비하한 인물이 장관 됐다”… 아시아 언론, 한준호 임명 주목 | https://n.news.naver.com/article/366/0001212084?ntype=RANKING
+조선비즈 3위 | “맞힌 학생만 다시 풀어봐”… 연세대 시험에 등장한 ‘AI 함정 문제’ | https://n.news.naver.com/article/366/0001212105?ntype=RANKING
+조선비즈 4위 | 국내 최대 여성단체 ‘조희대 대법원장 탄핵 기각 촉구’ 집회 예고 | https://n.news.naver.com/article/366/0001212143?ntype=RANKING
+조선비즈 5위 | 비행기 타고 골프 쳐도 한국보다 싸다… 訪日 한국인, 연간 첫 1000만명 돌파 눈앞 | https://n.news.naver.com/article/366/0001212125?ntype=RANKING
+동아일보 1위 | 한준호 이틀째 현장 행보…“결빙 사고, 예방 활동하면 충분히 막아” | https://n.news.naver.com/article/020/0003770238?ntype=RANKING
+동아일보 2위 | 국회의원 ‘수당 인상’엔 與野 한마음…내년 3.9% 셀프로 올린다 | https://n.news.naver.com/article/020/0003770272?ntype=RANKING
+동아일보 3위 | 민주당의 유체이탈 화법…“외신 탄핵 설명회 굉장히 성공적” | https://n.news.naver.com/article/020/0003770202?ntype=RANKING
+동아일보 4위 | 국힘 “김정은 카리스마 있다는 홍익표, 그야말로 정동영 시즌2” | https://n.news.naver.com/article/020/0003770219?ntype=RANKING
+동아일보 5위 | 시국선언 진정성 훼손 우려에…장동혁, 아주대 방문 연기 | https://n.news.naver.com/article/020/0003770236?ntype=RANKING
+뉴스1 1위 | "평생 다 못 써"…노소영 '1조 3800억 사회 기부설' 일파만파 | https://n.news.naver.com/article/421/0009347987?ntype=RANKING
+뉴스1 2위 | "키스 1900원, 영화 데이트 2800원"…일자리 없는 '노점 여친들' 거리로 | https://n.news.naver.com/article/421/0009347095?ntype=RANKING
+뉴스1 3위 | "굿바이, 아시아나"…여객기 66대 모두 자정 전 '귀환 작전' | https://n.news.naver.com/article/421/0009349017?ntype=RANKING
+뉴스1 4위 | 60대 부부 강도살해, 도박 탕진한 박용수…"내가 8000만원 빌려줬다" | https://n.news.naver.com/article/421/0009347871?ntype=RANKING
+뉴스1 5위 | 필리핀 아내 가출에도 의붓딸 홀로 키운 아빠…양육권 서류 위조 선처 | https://n.news.naver.com/article/421/0009347676?ntype=RANKING
+매일경제 1위 | “타지서 불의 사고로 사망했다”…26세에 세상 떠난 中 인기 여배우 | https://n.news.naver.com/article/009/0005778667?ntype=RANKING
+매일경제 2위 | “그거 영포티들 입던 옷 아냐?”…‘한물 갔던’ 브랜드, 이젠 2030이 입는다 | https://n.news.naver.com/article/009/0005778740?ntype=RANKING
+매일경제 3위 | “이젠 정말 버티기 힘들다”…미 금리 인상 충격에 강남·한강벨트 급매물 쏟아지나 | https://n.news.naver.com/article/009/0005778736?ntype=RANKING
+매일경제 4위 | 술 마신뒤 집에서 차례로…20대 소방관 2명, 미성년자 성폭행 혐의 입건 | https://n.news.naver.com/article/009/0005778544?ntype=RANKING
+매일경제 5위 | “한류는 한국 정부가 만든 것”…‘파친코’ 작가 발언 논란 | https://n.news.naver.com/article/009/0005778629?ntype=RANKING
+KBS 1위 | 북한, 서해상으로 근거리 탄도미사일 등 수 발 발사…엿새 만에 도발 | https://n.news.naver.com/article/056/0012314492?ntype=RANKING
+KBS 2위 | ‘탄핵 반발’ 법원장 첫 사표…헌재, 내일 첫 전원재판부 평의 | https://n.news.naver.com/article/056/0012314498?ntype=RANKING
+KBS 3위 | ‘배달 오토바이 출입 갈등에’…배달노조는 인권위 진정·아파트는 집회 제한 요청 | https://n.news.naver.com/article/056/0012314464?ntype=RANKING
+KBS 4위 | [단독] 이임성 ‘조작기소 특검’, 내일 경찰청장 예방…파견 인력 논의 | https://n.news.naver.com/article/056/0012314491?ntype=RANKING
+KBS 5위 | ‘운전석’ 비운 첫 자율주행 택시 도로 달린다 | https://n.news.naver.com/article/056/0012314507?ntype=RANKING
+강원일보 1위 | 실종 신고된 50대 여성 사흘 만에 제주 우도 등대 인근 절벽 아래서 숨진 채 발견 | https://n.news.naver.com/article/087/0001238420?ntype=RANKING
+강원일보 2위 | 교제하던 10대 여성이 이별 통보하자 차량에 감금하고 폭행한 30대 검거 | https://n.news.naver.com/article/087/0001238399?ntype=RANKING
+강원일보 3위 | 한준호 행안부 장관, 서대문구 주택 화재에 인명구조·진화 총력 긴급 지시 | https://n.news.naver.com/article/087/0001238273?ntype=RANKING
+강원일보 4위 | 여자친구 폭행하고 성폭행까지 해 숨지게 했으나 살인죄 인정되지 않자 유족, 거듭 엄벌 탄원 | https://n.news.naver.com/article/087/0001238356?ntype=RANKING
+강원일보 5위 | 한동훈 얼굴에 에코백 휘두른 70대 여성 입건&#8943;경찰, 멱살 잡힌 경위 등 추가 폭행 여부도 조사 | https://n.news.naver.com/article/087/0001238298?ntype=RANKING
+MBN 1위 | [속보] 합참 "북한, 서해상으로 미상 발사체 발사" | https://n.news.naver.com/article/057/0001982957?ntype=RANKING
+MBN 2위 | "진의 왜곡하지 말라" 올린 지 하루만에…문형배, '직권남용' 고발 당해 | https://n.news.naver.com/article/057/0001982916?ntype=RANKING
+MBN 3위 | "네 나라로 돌아가!"…한국계 군인, '돌려차기' 응징 [포크뉴스] | https://n.news.naver.com/article/057/0001982945?ntype=RANKING
+MBN 4위 | "귀하 차량이 과속 단속됐습니다"…경찰청 사칭 문자 기승 | https://n.news.naver.com/article/057/0001982919?ntype=RANKING
+MBN 5위 | 김혜경 여사, 전부 해외명품?…"남대문시장 팔찌" / 환자 사망에 '합의서' 내민 병원 [정오블핑] | https://n.news.naver.com/article/057/0001982920?ntype=RANKING
+경향신문 1위 | “김혜경 구두는 5만원, 멜라니아 정장은 850만원”…G20 패션에 쏠린 눈 [이윤정 기자의 소소월드] | https://n.news.naver.com/article/032/0003489322?ntype=RANKING
+경향신문 2위 | [속보]서울북부지법원장 사의 표명…대법원장 탄핵 국면 첫 법원장 사의 | https://n.news.naver.com/article/032/0003489345?ntype=RANKING
+경향신문 3위 | 삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감” | https://n.news.naver.com/article/032/0003489415?ntype=RANKING
+경향신문 4위 | ‘내 거인 듯 내 거 아닌’ 청년 여론…국민의힘 “나서지 말자” 신중론에 계파 갈등까지 | https://n.news.naver.com/article/032/0003489429?ntype=RANKING
+경향신문 5위 | 우크라·러시아 포로 1000명 교환한 날···트럼프, 젤렌스키에 사실상 ‘퇴진’ 압박 | https://n.news.naver.com/article/032/0003489413?ntype=RANKING
+서울신문 1위 | 10대 여친이 이별 통보하자 차량에 감금하고 폭행한 30대 검거…성범죄 혐의도 | https://n.news.naver.com/article/081/0003709515?ntype=RANKING
+서울신문 2위 | “한국 대통령 부부, 이지용·김희영!” 美 또 외교 결례…APEC 땐 ‘총리’라더니 | https://n.news.naver.com/article/081/0003709438?ntype=RANKING
+서울신문 3위 | “카톡 프사 바꿨네?” 괜히 민망했다면…이제 ‘조용히’ 바꾸세요 | https://n.news.naver.com/article/081/0003709464?ntype=RANKING
+서울신문 4위 | [속보] 집 나간 필리핀 국적 아내가 결혼 전에 낳은 딸 계속 키우려 공문서 위조한 男…법원 선처 | https://n.news.naver.com/article/081/0003709543?ntype=RANKING
+서울신문 5위 | “중소기업 직원은 웁니다”…밥값, 교통비, 병원비 모조리 ‘공짜’라는 삼성전자 복지 수준 | https://n.news.naver.com/article/081/0003709336?ntype=RANKING
+YTN 1위 | "독일 자동차는 끝났다" 유튜버 오열...中 전기차 시승 영상 화제 | https://n.news.naver.com/article/052/0002447726?ntype=RANKING
+YTN 2위 | 한준호 장관 이틀째 현장 행보...직무회피 의무 검토 | https://n.news.naver.com/article/052/0002447715?ntype=RANKING
+YTN 3위 | 회의장에선 '꾸벅꾸벅'..."트럼프 자화자찬 리얼리티쇼 전락" | https://n.news.naver.com/article/052/0002447651?ntype=RANKING
+YTN 4위 | '봉변' 한동훈에 에코백 휘두른 70대 여성 입건 | https://n.news.naver.com/article/052/0002447696?ntype=RANKING
+YTN 5위 | 7살 초등생, 어린이보호구역에서 통근버스에 참변 | https://n.news.naver.com/article/052/0002447719?ntype=RANKING
+국민일보 1위 | ‘모두의AI’ 쏟아지는 비판에…이 대통령 “국가의 입장에서 봐달라” | https://n.news.naver.com/article/005/0001891663?ntype=RANKING
+국민일보 2위 | ‘탄핵 찬성’ 고대 시국선언에 어제 서울대에서 본 학생이? | https://n.news.naver.com/article/005/0001891612?ntype=RANKING
+국민일보 3위 | “李는 의연했는데…” 한동훈 폭행 대응에 與 대변인이 한 말 | https://n.news.naver.com/article/005/0001891568?ntype=RANKING
+국민일보 4위 | 조국·이준석·윤미향·박원순·한준호…거대양당, 청년층 이탈 자초 | https://n.news.naver.com/article/005/0001891470?ntype=RANKING
+국민일보 5위 | 뉴노멀 ‘전쟁 장기화’… 평균 27년 “살해·굶주림 약자 집중” | https://n.news.naver.com/article/005/0001891670?ntype=RANKING
+노컷뉴스 1위 | "국힘, 비 좀 맞고 해요, 우비 벗어!"…더 강한 투쟁 원하는 시민들? | https://n.news.naver.com/article/079/0004221024?ntype=RANKING
+노컷뉴스 2위 | 커피 쏟은 알바생은 울컥…중년 손님들 "사장님, 혼내지 마세요"[이슈시개] | https://n.news.naver.com/article/079/0004220805?ntype=RANKING
+노컷뉴스 3위 | 국회의원 연봉 2년 연속 오른다…3.9% 인상안 본회의 통과 | https://n.news.naver.com/article/079/0004221017?ntype=RANKING
+노컷뉴스 4위 | 지팡이 짚은 79세 치킨 배달원…한인 덕에 '1억 6천만 원'[이슈세계] | https://n.news.naver.com/article/079/0004220951?ntype=RANKING
+노컷뉴스 5위 | [단독] 서초소방서 소방관 2명, 미성년자 성폭행 혐의 입건 | https://n.news.naver.com/article/079/0004220658?ntype=RANKING
+연합뉴스 1위 | 서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45% | https://n.news.naver.com/article/001/0016502493?ntype=RANKING
+연합뉴스 2위 | "이대로면 2055년 소득 19.2%가 건보·장기요양보험료"(종합) | https://n.news.naver.com/article/001/0016503379?ntype=RANKING
+연합뉴스 3위 | 제주 우도서 50대 여성 실종 사흘째 숨진 채 발견(종합) | https://n.news.naver.com/article/001/0016503260?ntype=RANKING
+연합뉴스 4위 | 고려대서 또 대자보 훼손…대법원장 탄핵 찬성 의견 담겨 | https://n.news.naver.com/article/001/0016503416?ntype=RANKING
+연합뉴스 5위 | "더 베낄 게 없다" 독일 유튜버 울린 中 전기차의 역습 | https://n.news.naver.com/article/001/0016503102?ntype=RANKING
+이데일리 1위 | 까도 까도 불륜…젠슨 황, 다른 외국 여성들과도 성관계 시인 | https://n.news.naver.com/article/018/0006426243?ntype=RANKING
+이데일리 2위 | 선 넘은 인종차별에 돌려차기 ‘응징’…한국계 남성, 정체가 (영상) | https://n.news.naver.com/article/018/0006426432?ntype=RANKING
+이데일리 3위 | “우리가 먹여 살렸다고?”…한국인 우르르 몰려간 日 소도시 | https://n.news.naver.com/article/018/0006426421?ntype=RANKING
+이데일리 4위 | 최태원의 경고…“반도체 의존 너무 크다, 5년이 골든타임” | https://n.news.naver.com/article/018/0006426326?ntype=RANKING
+이데일리 5위 | 李 지지율 결국 20%대…40대 둑 무너지며 조기 레임덕 경고음 | https://n.news.naver.com/article/018/0006426416?ntype=RANKING
+대전일보 1위 | 軍 "북한, 서해상으로 미상 발사체 발사"… 엿새 만에 추가 도발 | https://n.news.naver.com/article/656/0000195717?ntype=RANKING
+대전일보 2위 | 노동장관 "정년연장 11만 명 추산… 청년 일자리 잠식 없게 지원" | https://n.news.naver.com/article/656/0000195708?ntype=RANKING
+대전일보 3위 | 젠슨 황 불륜 상대 또… 美 의회서 최소 4명과 혼외관계 인정 | https://n.news.naver.com/article/656/0000195691?ntype=RANKING
+대전일보 4위 | 10대 여친에 이별통보 받자 차량 감금·폭행한 30대 검거 | https://n.news.naver.com/article/656/0000195700?ntype=RANKING
+대전일보 5위 | 천안-당진 고속도로 '반쪽' 개설 오명 벗는다 | https://n.news.naver.com/article/656/0000195677?ntype=RANKING
+파이낸셜뉴스 1위 | "조작인 줄 알았는데"…코인 빚 2억 '94% 탕감' 판결에 형평성 논란 '시끌' | https://n.news.naver.com/article/014/0005620253?ntype=RANKING
+파이낸셜뉴스 2위 | 남편도 아이도 있는데…거래처 사장 아들에게 마음 빼앗긴 30대 유부녀 [어떻게 생각하세요] | https://n.news.naver.com/article/014/0005619827?ntype=RANKING
+파이낸셜뉴스 3위 | 58세 김건모, 이전보다 야윈 모습…10년 만에 자작곡 발표 | https://n.news.naver.com/article/014/0005620133?ntype=RANKING
+파이낸셜뉴스 4위 | "13억 계좌서 10억 사라졌다"…'신기루 코스피' 충격에 앓아누운 개미들 | https://n.news.naver.com/article/014/0005620006?ntype=RANKING
+파이낸셜뉴스 5위 | '에코백' 맞고 쓰러진 한동훈에..."李대통령은 얼마나 의연했냐"는 민주당 수석대변인 | https://n.news.naver.com/article/014/0005620163?ntype=RANKING
+한겨레 1위 | “변호사 3명 꺾고” AI로 소송 이겼다…대형 보험사 상대 1심 승소 | https://n.news.naver.com/article/028/0002837166?ntype=RANKING
+한겨레 2위 | 김건희 변호인, 김혜경 여사 ‘큐빅 반지’ 두고 ‘다이아’ 사진 올리더니… | https://n.news.naver.com/article/028/0002837108?ntype=RANKING
+한겨레 3위 | ‘수사 대상’ 한준호 이해충돌 논란에…행안부, 직무회피 여부 검토 | https://n.news.naver.com/article/028/0002837183?ntype=RANKING
+한겨레 4위 | 민주당, 유엔 보고관에 “조희대 탄핵, 처음부터 꺼낸 수단 아냐” 서한 | https://n.news.naver.com/article/028/0002837165?ntype=RANKING
+한겨레 5위 | 남이섬 일으킨 금손 “500만원씩 장학금”…제주 돌밭 3만평의 기적 | https://n.news.naver.com/article/028/0002837058?ntype=RANKING
+조선일보 1위 | 국내 최대 여성단체도 “조희대 탄핵 기각하라” | https://n.news.naver.com/article/023/0004015717?ntype=RANKING
+조선일보 2위 | 싱가포르·인도 언론 “‘가장 더러운 인종’ 발언 한준호 장관 임명” | https://n.news.naver.com/article/023/0004015679?ntype=RANKING
+조선일보 3위 | 이화영, 성탄절 가석방 제외... “법무부에 깊은 유감 느껴” | https://n.news.naver.com/article/023/0004015741?ntype=RANKING
+조선일보 4위 | 연속 적자 난 삼성전자 완제품 임원 600명, 내년 연봉 동결 | https://n.news.naver.com/article/023/0004015727?ntype=RANKING
+조선일보 5위 | ‘曺 탄핵 찬성’ 대학 시국선언마다 등장하는 이들은 누구? | https://n.news.naver.com/article/023/0004015739?ntype=RANKING
+부산일보 1위 | 제주 우도서 실종된 50대 여성, 사흘 만에 숨진 채 발견 | https://n.news.naver.com/article/082/0001412133?ntype=RANKING
+부산일보 2위 | 10대와 사귀던 30대 남성, 이별통보 받자 감금·폭행… 신체 촬영 혐의도 | https://n.news.naver.com/article/082/0001412153?ntype=RANKING
+부산일보 3위 | "조카, 생모가 찾아"…어머니 부탁에 주소 무단조회해 여성 집까지 찾아간 경찰관 | https://n.news.naver.com/article/082/0001412126?ntype=RANKING
+부산일보 4위 | '배달 갈등' 청담아파트, 경찰에 "집회 막고 인력 배치해달라" 요청 | https://n.news.naver.com/article/082/0001412121?ntype=RANKING
+부산일보 5위 | 합참 "북한, 서해상 탄도미사일 발사"…지난 10일 이후 엿새 만 '올해 21번째' | https://n.news.naver.com/article/082/0001412143?ntype=RANKING
+디지털타임스 1위 | “거대권력에 굴하지 않을 것”…與, ‘조희대·한준호’ 이어 ‘박상용 리스크’ | https://n.news.naver.com/article/029/0003064853?ntype=RANKING
+디지털타임스 2위 | [속보] 제주 우도서 ‘3일째 실종’ 50대 여성, 숨진 채 발견 | https://n.news.naver.com/article/029/0003064858?ntype=RANKING
+디지털타임스 3위 | 李지지율 29%대 추락 잇따라, 민주지지층서 70%선 붕괴…한준호 임명반대 75%↑ | https://n.news.naver.com/article/029/0003064721?ntype=RANKING
+디지털타임스 4위 | 한동훈 얼굴에 ‘묵직’ 에코백 가격한 70대 입건, 멱살잡이도 수사…극우테러 ‘엄벌론’ | https://n.news.naver.com/article/029/0003064814?ntype=RANKING
+디지털타임스 5위 | ‘조희대 탄핵 반발’ 첫 법원장 사직 표명…윤상도 서울북부지방법원장 | https://n.news.naver.com/article/029/0003064754?ntype=RANKING
+머니투데이 1위 | 불륜, 불륜, 불륜, 또 불륜...젠슨 황, 외국 여성 2명과 관계 추가 인정 | https://n.news.naver.com/article/008/0005456158?ntype=RANKING
+머니투데이 2위 | "네 나라로 가"…미국 인종차별에 한국계 미군, 돌려차기 참교육 | https://n.news.naver.com/article/008/0005456216?ntype=RANKING
+머니투데이 3위 | [단독] 집값 띄우기 과태료 '3000만원 vs 취득가 10%'… 상한 조정 검토 | https://n.news.naver.com/article/008/0005456266?ntype=RANKING
+머니투데이 4위 | "억울한 피해 막아야" vs "수사력 낭비"…고소고발 남발 해법은 | https://n.news.naver.com/article/008/0005456261?ntype=RANKING
+머니투데이 5위 | 미중, 반도체부터 한반도까지 논의…156분 만찬서 '관계 안정' 강조 | https://n.news.naver.com/article/008/0005456324?ntype=RANKING
+SBS Biz 1위 | H램프 없애고 새단장…현대차, '더 뉴 싼타페' 최초 공개 | https://n.news.naver.com/article/374/0000549617?ntype=RANKING
+SBS Biz 2위 | "초과이익 환수, 재산권 침해" 분노한 재건축 조합장, 청와대 앞 삭발 | https://n.news.naver.com/article/374/0000549714?ntype=RANKING
+SBS Biz 3위 | [단독] 삼성 가전, 고칠 때도 옮길 때도 더 낸다 | https://n.news.naver.com/article/374/0000549676?ntype=RANKING
+SBS Biz 4위 | '그 배터리, 탑승 안 됩니다'…비행기·열차 타려다 낭패 | https://n.news.naver.com/article/374/0000549758?ntype=RANKING
+SBS Biz 5위 | 김이탁 국토차관 "20년 민간임대 모기지 곧 출시…재초환은 국회서" | https://n.news.naver.com/article/374/0000549766?ntype=RANKING
+농민신문 1위 | 지하철 바닥도 태웠다…‘리튬배터리 휴대기기 화재’ 4년여간 1132건 | https://n.news.naver.com/article/662/0000110808?ntype=RANKING
+농민신문 2위 | ‘모두의 AI’는 ‘모두의’ AI 될까?…기자가 직접 써보니 | https://n.news.naver.com/article/662/0000110815?ntype=RANKING
+농민신문 3위 | 과체중·비만 성인 ‘이 아열대과일’ 가루 먹었더니…뜻밖의 ‘혈압’ 조절 효과 | https://n.news.naver.com/article/662/0000110790?ntype=RANKING
+농민신문 4위 | 논에선 콩 썩고, 창고에선 안 마르고…보리농사까지 덮친 ‘겨울장마’ | https://n.news.naver.com/article/662/0000110789?ntype=RANKING
+농민신문 5위 | 중국서 또 ‘도둑 시청’ 논란…이번엔 ‘100일의 거짓말’ | https://n.news.naver.com/article/662/0000110793?ntype=RANKING
+kbc광주방송 1위 | "후배들 위해 써달라"…80대 약사, 모교 전남여고에 5억 원 상당 펀드 기부 | https://n.news.naver.com/article/660/0000123740?ntype=RANKING
+kbc광주방송 2위 | '한준호 임명 강행' 후폭풍…李대통령 지지율 20%대 추락, 與 내부서도 자성론 | https://n.news.naver.com/article/660/0000123747?ntype=RANKING
+kbc광주방송 3위 | '색동날개' 아시아나, 38년 만에 '마지막 비행'…17일 대한항공 통합 출범 | https://n.news.naver.com/article/660/0000123737?ntype=RANKING
+kbc광주방송 4위 | 20대 소방관 2명, 미성년자 성폭행 혐의 입건…직위 해제 | https://n.news.naver.com/article/660/0000123724?ntype=RANKING
+kbc광주방송 5위 | 박균택 "사법부 독립, 잘못 만들어진 신화...오해, 헌법적 근거 없어, 법원 노터치 성역 아냐"[여의도초대석] | https://n.news.naver.com/article/660/0000123754?ntype=RANKING
+미디어오늘 1위 | 인천지법 단독판사 "조희대 탄핵 우려, 재판독립 위협 용납 안 돼" 반발 | https://n.news.naver.com/article/006/0000139301?ntype=RANKING
+미디어오늘 2위 | MBN, 종편 역대 최고점으로 5년 재승인 | https://n.news.naver.com/article/006/0000139302?ntype=RANKING
+미디어오늘 3위 | EBS 사장에 추덕담 최종 내정 | https://n.news.naver.com/article/006/0000139299?ntype=RANKING
+미디어오늘 4위 | 李대통령, 3년 전 尹 국민반대 인사 강행 "폭력적 지배, 말로 어땠나" 성토하더니 | https://n.news.naver.com/article/006/0000139297?ntype=RANKING
+미디어오늘 5위 | 조희대 탄핵 비판 여론에 '언론이 문제' 주장한 민주당 의원들 | https://n.news.naver.com/article/006/0000139298?ntype=RANKING
+TV조선 1위 | 인형인줄…50만뷰 수능강사, 성형 의혹에 입 열었다 | https://n.news.naver.com/article/448/0000657821?ntype=RANKING
+TV조선 2위 | [단독] "조희대보다 더 많이"…전직 헌법재판관들 '與 법률대리인단' 거절 | https://n.news.naver.com/article/448/0000657781?ntype=RANKING
+TV조선 3위 | "한동훈 아쉽더라…李대통령 칼 맞아도 의연" 민주당 대변인의 말 | https://n.news.naver.com/article/448/0000657829?ntype=RANKING
+TV조선 4위 | [단독] 서울대 '조희대 파면' 시위 15학번 男, 9년 전 본관 불법점거 참여…당시 섬뜩한 글 보니 | https://n.news.naver.com/article/448/0000657751?ntype=RANKING
+TV조선 5위 | 51% "李대통령 재판 지금 재개해야"…25% "임기 후 진행" | https://n.news.naver.com/article/448/0000657813?ntype=RANKING
+지디넷코리아 1위 | 피 한 방울로 100가지 암 조기 포착…美 FDA, 혈액검사 승인 | https://n.news.naver.com/article/092/0002449867?ntype=RANKING
+지디넷코리아 2위 | "갤럭시S27 울트라에 최신 스냅드래곤8 탑재…단가 47만원" | https://n.news.naver.com/article/092/0002449736?ntype=RANKING
+지디넷코리아 3위 | 아파트 "배달 오토바이 출입금지"…배민·쿠팡이츠·요기요 속앓이 | https://n.news.naver.com/article/092/0002449857?ntype=RANKING
+지디넷코리아 4위 | 유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다 | https://n.news.naver.com/article/092/0002449797?ntype=RANKING
+지디넷코리아 5위 | 밤에 푹 자고 싶다면...낮에 해야 할 일이 있었다 | https://n.news.naver.com/article/092/0002449726?ntype=RANKING
+뉴시스 1위 | "죽을 때까지 다 못 쓰는 돈"…노소영 '1조3800억 기부설' 일파만파 | https://n.news.naver.com/article/003/0014387380?ntype=RANKING
+뉴시스 2위 | 행안부, 한준호 '직무회피' 대상 여부 검토…권익위에 의견 구해 | https://n.news.naver.com/article/003/0014386887?ntype=RANKING
+뉴시스 3위 | 李대통령 "'모두의 AI', 여러 회사 참여시켜 낭비?…효율 위해 경쟁 도입한 것" | https://n.news.naver.com/article/003/0014387811?ntype=RANKING
+뉴시스 4위 | [속보]사법연수원 법관교수들 "부당한 대법원장 탄핵 우려" | https://n.news.naver.com/article/003/0014388126?ntype=RANKING
+뉴시스 5위 | '굿바이 아시아나'…인천공항 헌정영상에 누리꾼들 '울컥' | https://n.news.naver.com/article/003/0014387865?ntype=RANKING
+여성신문 1위 | [단독] ‘국악계 성폭력’ 전 국립국악관현악단원 법정구속…“재판부 엄벌 의지” | https://n.news.naver.com/article/310/0000142722?ntype=RANKING
+여성신문 2위 | 서울대 교수·대통령상 수상자…국악계 성폭력 가해 3인 지목 | https://n.news.naver.com/article/310/0000142675?ntype=RANKING
+여성신문 3위 | “먼저 총알 맞는 건 여성” AI 윤리 연구자의 경고 | https://n.news.naver.com/article/310/0000142655?ntype=RANKING
+여성신문 4위 | ‘어벤져스: 둠스데이’, 마블은 위기에 ‘이런’ 선택을 해버려 | https://n.news.naver.com/article/310/0000142704?ntype=RANKING
+여성신문 5위 | 대학가 시국선언에 몸 낮춘 민주…“대학생 가르치려 들기 전에 들었어야” | https://n.news.naver.com/article/310/0000142711?ntype=RANKING
+문화일보 1위 | [속보]10대 여친에게 이별 통보 받자 차에 가두고 때린 30대男 | https://n.news.naver.com/article/021/0002840562?ntype=RANKING
+문화일보 2위 | “첫 손님이었는데…” 인천공항이 보낸 마지막 인사, 조회수 125만회 | https://n.news.naver.com/article/021/0002840554?ntype=RANKING
+문화일보 3위 | “한동훈 아쉽더라…李대통령은 칼 맞았을 때도 의연” 與대변인의 말 | https://n.news.naver.com/article/021/0002840528?ntype=RANKING
+문화일보 4위 | [속보]제주 우도서 여성 실종 사흘만에 숨진 채 발견 | https://n.news.naver.com/article/021/0002840561?ntype=RANKING
+문화일보 5위 | 금태섭, 정청래에 “대법원장 탄핵이 민주당 단합대회냐” | https://n.news.naver.com/article/021/0002840568?ntype=RANKING
+월간 산 1위 | 절명시 남기고 떠난 선비 닮은 꼿꼿한 산 [전라도의 숨은 명산 구례 계족산] | https://n.news.naver.com/article/094/0000014035?ntype=RANKING
+월간 산 2위 | 쇼핑카트 끌고 미국 횡단한 실직 청년, 완주 직후 소매치기 당해 기록 도난 | https://n.news.naver.com/article/094/0000014032?ntype=RANKING
+월간 산 3위 | 官만 쳐다보는 한·일 지고…민간자원봉사 스위스 뜬다 [척척박산 산장문화] | https://n.news.naver.com/article/094/0000014033?ntype=RANKING
+월간 산 4위 | "가벼울수록 멀리 간다" 160km 트레일러너의 선택 [GEAR 2026 | 아크테릭스 애슬릿 염주호] | https://n.news.naver.com/article/094/0000014030?ntype=RANKING
+월간 산 5위 | 산에서 차 한잔…보온병은 필수죠 [GEAR 2026 | 다도산행가 정재연] | https://n.news.naver.com/article/094/0000014034?ntype=RANKING
+매일신문 1위 | [속보] 안민석 '최서원(최순실) 명예훼손' 항소심 선고 돌연 연기…징역 1년 구형, 연기 사유 안 밝혀져 | https://n.news.naver.com/article/088/0001046321?ntype=RANKING
+매일신문 2위 | '걸어서 배달' 요구한 청담 아파트…이번엔 경찰에 집회 금지 요청 | https://n.news.naver.com/article/088/0001046308?ntype=RANKING
+매일신문 3위 | "언니도 데려와" 여중생 4명과 성관계한 최영중…징역 15년 구형 | https://n.news.naver.com/article/088/0001046094?ntype=RANKING
+매일신문 4위 | 한준호 장관 맞은 행안부 공무원들, 골치 아픈 숙제 생겼다?…되풀이되는 '장관 직무회피' 논란 [시사뒷담] | https://n.news.naver.com/article/088/0001046265?ntype=RANKING
+매일신문 5위 | 李 지지율 결국 앞자리 '2' 찍었다…긍정 29.8%·부정 68.5% | https://n.news.naver.com/article/088/0001046287?ntype=RANKING
+경기일보 1위 | ‘尹 멘토’ 신평 “한준호 거짓말이 이재명의 얼굴…정치인생 종착역” | https://n.news.naver.com/article/666/0000137007?ntype=RANKING
+경기일보 2위 | “연봉 8천만원·키 178㎝”…미혼 여성이 꼽은 ‘이상적인 남편’ 스펙 | https://n.news.naver.com/article/666/0000136982?ntype=RANKING
+경기일보 3위 | 음주 뺑소니 50대, 현장에 OOO 떨어진 줄 모르고 달아났다 ‘덜미’ | https://n.news.naver.com/article/666/0000136983?ntype=RANKING
+경기일보 4위 | ‘통 큰 산타’ 이재용…크리스마스이브에 기본급 300% 쏜다 | https://n.news.naver.com/article/666/0000136846?ntype=RANKING
+경기일보 5위 | “한국 부동산 세금 무겁다? 착각이었다”…해외 9개 도시와 비교해 보니 ‘반전’ | https://n.news.naver.com/article/666/0000136989?ntype=RANKING
+데일리안 1위 | [속보] '20대女 2명 심정지' 서대문구 남가좌동 빌라서 화재…한준호 "구조 총력" 긴급 지시 | https://n.news.naver.com/article/119/0003166846?ntype=RANKING
+데일리안 2위 | 제주서 집 나선 뒤 연락 끊긴 50대女...절벽 아래서 숨진 채 발견 | https://n.news.naver.com/article/119/0003167210?ntype=RANKING
+데일리안 3위 | 朴·尹 때와 다른 조희대 탄핵심판…재판장·주심 모두 진보 성향 | https://n.news.naver.com/article/119/0003167092?ntype=RANKING
+데일리안 4위 | 순방 중이니 비판 말라는 靑…김석기 "해외에 있다고 비판 사라지겠나" | https://n.news.naver.com/article/119/0003167179?ntype=RANKING
+데일리안 5위 | "성인인 줄"...'미성년자 성폭행 혐의' 20대 소방관 2명 결국 | https://n.news.naver.com/article/119/0003166924?ntype=RANKING
+연합뉴스TV 1위 | 제주 우도 실종 50대 여성 사흘 만에 숨진 채 발견 | https://n.news.naver.com/article/422/0000936897?ntype=RANKING
+연합뉴스TV 2위 | 지팡이 짚은 79세 치킨 배달원…열흘 만에 '1억 6천만 원' 온정 | https://n.news.naver.com/article/422/0000936857?ntype=RANKING
+연합뉴스TV 3위 | '명품' 지갑 선물 받은 아빠…안에 든 '현금 세 장' 의미는 | https://n.news.naver.com/article/422/0000936913?ntype=RANKING
+연합뉴스TV 4위 | 한준호 '이해충돌' 논란…행안부, 직무회피 검토 | https://n.news.naver.com/article/422/0000936924?ntype=RANKING
+연합뉴스TV 5위 | 20대 소방관 2명, 미성년자 성폭행 혐의 입건…직위 해제 | https://n.news.naver.com/article/422/0000936755?ntype=RANKING
+오마이뉴스 1위 | 정청래, 한준호 임명에 "미움 받을 용기 없는 당 돼버려" | https://n.news.naver.com/article/047/0002539784?ntype=RANKING
+오마이뉴스 2위 | 청담 아파트 배달라이더 분신 현장에 남은 메시지 | https://n.news.naver.com/article/047/0002539715?ntype=RANKING
+오마이뉴스 3위 | [단독] 두 고교 시국선언, '총학생회' 이어 '1학년 일동'도 가짜 | https://n.news.naver.com/article/047/0002539785?ntype=RANKING
+오마이뉴스 4위 | '조희대 탄핵소추안' 가결 후 법원장 첫 사의 | https://n.news.naver.com/article/047/0002539720?ntype=RANKING
+오마이뉴스 5위 | '모두의 AI' 성능 논란에 대통령 "흉보고 놀리면 진짜 바보 돼" | https://n.news.naver.com/article/047/0002539674?ntype=RANKING
+블로터 1위 | [위기의 삼성 DX]① 매출 9조 늘었는데…영업이익률 0%대 | https://n.news.naver.com/article/293/0000094895?ntype=RANKING
+블로터 2위 | [단독] 부산·경남은행 대등합병 구상…통합은행 명칭 '경남' 가능성 | https://n.news.naver.com/article/293/0000094883?ntype=RANKING
+블로터 3위 | 매출 29억인데 금융자산 2339억…광무, 증시 변동성·차입 '이중고' | https://n.news.naver.com/article/293/0000094891?ntype=RANKING
+블로터 4위 | [위기의 삼성 DX]④흑자 전환 급한 노태문, 내부 결속도 과제 | https://n.news.naver.com/article/293/0000094901?ntype=RANKING
+블로터 5위 | 현대차, 판매 부진 가려준 '환율의 마법' 풀리나 | https://n.news.naver.com/article/293/0000094889?ntype=RANKING
+CJB청주방송 1위 | [속보] '미역국에 독' 망상...강서구 '친모 살해' 40대女 "기억 못한다" | https://n.news.naver.com/article/655/0000033961?ntype=RANKING
+CJB청주방송 2위 | [속보] 국악계 타악 연주자 '제자 강제추행 혐의'...1심서 실형·법정구속 | https://n.news.naver.com/article/655/0000033960?ntype=RANKING
+CJB청주방송 3위 | 이진숙 "한준호 임명 기준이라면 난 국무총리감"..."장관직 스스로 희화화" | https://n.news.naver.com/article/655/0000033959?ntype=RANKING
+CJB청주방송 4위 | G20 둘째 날 李 대통령 '미발언'...靑 "美 외교 결례 아냐, 사전 양해 구해" | https://n.news.naver.com/article/655/0000033958?ntype=RANKING
+CJB청주방송 5위 | 국민의힘, '한준호 방지법' 제정 추진..."반드시 사퇴해야" | https://n.news.naver.com/article/655/0000033957?ntype=RANKING
+비즈워치 1위 | "환경 탓만 할 수 없다"…삼성전자, '적자' DX 임원 연봉 동결 | https://n.news.naver.com/article/648/0000053576?ntype=RANKING
+비즈워치 2위 | 매매는 '스산' 전세는 '불장'…성북·도봉 '악소리' | https://n.news.naver.com/article/648/0000053579?ntype=RANKING
+비즈워치 3위 | 돈 줄 말랐나, 두려워 못 사나...외국인 매도에 버틸 힘 없는 코스피 | https://n.news.naver.com/article/648/0000053572?ntype=RANKING
+비즈워치 4위 | 삼성 내년 전략은?…반도체 굳히기, 완제품 뒤집기 | https://n.news.naver.com/article/648/0000053575?ntype=RANKING
+비즈워치 5위 | 신현송 "한은 지방이전, 심장-몸 분리하는 격"…노사 한목소리 반대 | https://n.news.naver.com/article/648/0000053580?ntype=RANKING
+세계일보 1위 | 뚝배기 달걀찜 바닥까지 긁어 먹었는데…의사가 꼽은 최악의 조리법 | https://n.news.naver.com/article/022/0004183363?ntype=RANKING
+세계일보 2위 | 李, 지지율 20%대로 추락…조희대 대법원장 탄핵, 한준호 행안부 장관 인사 논란? [수민이가 궁금해요] | https://n.news.naver.com/article/022/0004183499?ntype=RANKING
+세계일보 3위 | 노소영 ‘1조3800억 기부설’…재상고심 앞두고 SNS서 확산 | https://n.news.naver.com/article/022/0004183443?ntype=RANKING
+세계일보 4위 | 까르띠에인 줄 알았던 시계…영부인이 차니 10만원대가 7300만원 됐다 | https://n.news.naver.com/article/022/0004183429?ntype=RANKING
+세계일보 5위 | [단독] 대법원장 탄핵소추 여파… 현직 법원장 첫 사의 표명 | https://n.news.naver.com/article/022/0004183449?ntype=RANKING
+한국경제TV 1위 | 하정우·차정원 '신혼집'에 쏠린 눈…100평 넘는 '120억' 고급빌라? | https://n.news.naver.com/article/215/0001276342?ntype=RANKING
+한국경제TV 2위 | 이상민, '전처 이혜영과' 40억 공방에…"누나 고생 많았네" 고영욱 등판한 사연 | https://n.news.naver.com/article/215/0001276395?ntype=RANKING
+한국경제TV 3위 | 삼전·닉스 2.5조 팔아 치우더니…외국인 '뜻밖의 행보' | https://n.news.naver.com/article/215/0001276432?ntype=RANKING
+한국경제TV 4위 | 금값 주저앉고 비트코인 반토막…주목 받는 새 피난처 | https://n.news.naver.com/article/215/0001276399?ntype=RANKING
+한국경제TV 5위 | 독일차 벽 넘을까?…"얼마나 좋길래" 車유튜버 시승 중 눈물 쏟은 사연 [글로벌 pick] | https://n.news.naver.com/article/215/0001276450?ntype=RANKING
+헬스조선 1위 | “혈관에 피떡 생길라”… 의사도 피한다는 ‘위험한 음식’ 3가지 | https://n.news.naver.com/article/346/0000120438?ntype=RANKING
+헬스조선 2위 | “콩팥 공격하는 독 만드는 셈” 잡곡밥 먹는 사람 꼭 보세요 | https://n.news.naver.com/article/346/0000120441?ntype=RANKING
+헬스조선 3위 | “살 안 찌는 사람들 특징”… 장나라가 실천하는 ‘식사 습관’ | https://n.news.naver.com/article/346/0000120488?ntype=RANKING
+헬스조선 4위 | 저렴한데, 꼭 먹어야 할 영양 덩어리… ‘보약 채소’, 정체는 고구마순 | https://n.news.naver.com/article/346/0000120444?ntype=RANKING
+헬스조선 5위 | “사흘 만에 바지 흘러내릴 정도”… 소유, 체중 감소 원인으로 꼽은 건? | https://n.news.naver.com/article/346/0000120435?ntype=RANKING
+채널A 1위 | [단독]민주당, UN ‘조희대 탄핵 우려’에 답신 보내…“탄핵, 처음부터 선택한 수단 아냐” | https://n.news.naver.com/article/449/0000370936?ntype=RANKING
+채널A 2위 | 아시아나 승무원의 마지막 기내방송 결국 참지 못하고 눈물 [현장영상] | https://n.news.naver.com/article/449/0000370910?ntype=RANKING
+채널A 3위 | [단독]고려대서 또 대자보 훼손…탄핵 찬성 측 대자보 뜯겨 | https://n.news.naver.com/article/449/0000370942?ntype=RANKING
+채널A 4위 | 민주당 박성준, 봉변 당한 한동훈에 “당당하고 돌파하는 모습 보여줬어야” | https://n.news.naver.com/article/449/0000370938?ntype=RANKING
+채널A 5위 | 제주 우도서 실종된 50대 여성, 사흘만에 숨진채 발견 [자막뉴스] | https://n.news.naver.com/article/449/0000370954?ntype=RANKING
+뉴스타파 1위 | [칼럼] 한준호 임명으로 본 이 대통령 인사의 치명적 결함 | https://n.news.naver.com/article/607/0000003644?ntype=RANKING
+뉴스타파 2위 | 대통령실 특활비 소송 ①재판이 시작됐다 | https://n.news.naver.com/article/607/0000003645?ntype=RANKING
+뉴스타파 3위 | K원전 이상신호... 손실은 누구 몫인가 | https://n.news.naver.com/article/607/0000003643?ntype=RANKING
+뉴스타파 4위 | ‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹&#9328; '쪼개진 기소와 협조자 봐주기' | https://n.news.naver.com/article/607/0000003642?ntype=RANKING
+뉴스타파 5위 | [다큐 뉴스타파] 만일 당신이 범죄피해자가 된다면 | https://n.news.naver.com/article/607/0000003641?ntype=RANKING
+조세일보 1위 | “배달 음식은 받고 오토바이는 안 된다?”… 청담르엘, 갈등 고조 | https://n.news.naver.com/article/123/0002396254?ntype=RANKING
+조세일보 2위 | "그냥 잠 좀 못 자는 건데"… 방치한 불면증, 괜찮을까? | https://n.news.naver.com/article/123/0002396240?ntype=RANKING
+조세일보 3위 | "코스피 1만 간다더니"...뉴욕발 악재까지, 고점 물린 개미들 '피눈물' | https://n.news.naver.com/article/123/0002396315?ntype=RANKING
+조세일보 4위 | “AI인 줄 알았다” 조회수 50만 터진 영어 강사…외모 논란에 직접 입장 | https://n.news.naver.com/article/123/0002396322?ntype=RANKING
+조세일보 5위 | 버핏 유언장 공개…비서에 40억, 본사 직원에 최소 1억씩 | https://n.news.naver.com/article/123/0002396236?ntype=RANKING
+디지털데일리 1위 | “GPU 100만대 돌려도 279조년…비트코인 해킹 사실상 불가능” | https://n.news.naver.com/article/138/0002252349?ntype=RANKING
+디지털데일리 2위 | [현장] ‘개뼈다귀’ 빼고 신기술 채웠다…더 뉴 싼타페, 신차급 변신 | https://n.news.naver.com/article/138/0002252237?ntype=RANKING
+디지털데일리 3위 | "팹 4기론 부족하다" 기업 요청에 판 키운 '호남 반도체'… 성패 가를 열쇠 | https://n.news.naver.com/article/138/0002252318?ntype=RANKING
+디지털데일리 4위 | 신한은행 근속 15년 이상 희망퇴직...39세도 포함 | https://n.news.naver.com/article/138/0002252355?ntype=RANKING
+디지털데일리 5위 | [IT클로즈업] 우아한형제들, 왜 ‘배민’으로 바꾸나…‘배민 2.0’에 담긴 변화는 | https://n.news.naver.com/article/138/0002252361?ntype=RANKING
+아이뉴스24 1위 | 친구 머리채 잡고 개처럼 끌고 다닌 초등생&#8943;학폭 기록 없이 사립중 합격 | https://n.news.naver.com/article/031/0001084486?ntype=RANKING
+아이뉴스24 2위 | "퇴근했더니 아내 표정이 이상하더라"&#8943;털어 놓은 사실에 남편 '분개' [헬스+] | https://n.news.naver.com/article/031/0001084532?ntype=RANKING
+아이뉴스24 3위 | 이 대통령, '모두의 AI' 성능 논란에 "인공지능도 배워가는 과정" | https://n.news.naver.com/article/031/0001084379?ntype=RANKING
+아이뉴스24 4위 | 삼성전자 한 지붕 두 살림…반도체는 초호황, 완제품 임원은 연봉 동결 | https://n.news.naver.com/article/031/0001084664?ntype=RANKING
+아이뉴스24 5위 | 코인 투자 실패로 빚만 2억&#8943;개인회생으로 94%나 탕감? | https://n.news.naver.com/article/031/0001084608?ntype=RANKING
+주간조선 1위 | 아시아나 승무원의 울먹이는 작별 인사…"모실 수 있어 영광이었습니다" | https://n.news.naver.com/article/053/0000063904?ntype=RANKING
+주간조선 2위 | 세금 10억 안 낸 유튜버, 드레스룸 열었더니 명품만 10억원어치 | https://n.news.naver.com/article/053/0000063890?ntype=RANKING
+주간조선 3위 | '이순채 효과' 이삭토스트, 전국 알바생 2340명에 쏜 선물은? | https://n.news.naver.com/article/053/0000063892?ntype=RANKING
+주간조선 4위 | 문형배 "尹 파면 8대 0에 기여" 발언 파장…직권남용 등 혐의로 고발당해 | https://n.news.naver.com/article/053/0000063899?ntype=RANKING
+주간조선 5위 | 조희대 탄핵에 사법부 반발 확산…현직 법원장 첫 사의 | https://n.news.naver.com/article/053/0000063898?ntype=RANKING
+코리아헤럴드 1위 | Breaking taboos or crossing the line? Netflix's ‘Tantara’ divides viewers, critics | https://n.news.naver.com/article/044/0000293495?ntype=RANKING
+코리아헤럴드 2위 | 'Avengers: Doomsday' is out in Korea. Here's what you need to know | https://n.news.naver.com/article/044/0000293504?ntype=RANKING
+코리아헤럴드 3위 | Cartier or Namdaemun? First lady's W10,000 bracelet stirs online buzz | https://n.news.naver.com/article/044/0000293501?ntype=RANKING
 코리아헤럴드 4위 | Did South Korean style icon Cha Jung-won wear Viktor&Rolf for her wedding? | https://n.news.naver.com/article/044/0000293424?ntype=RANKING
-코리아헤럴드 5위 | In a first, women lead all 3 major Korean broadcast newsrooms | https://n.news.naver.com/article/044/0000293446?ntype=RANKING
-주간경향 1위 | 탄핵집회서 ‘배신자’ 휘두른 에코백에 쓰러진 한동훈 “힘들어도 함께 가겠다” | https://n.news.naver.com/article/033/0000054074?ntype=RANKING
-주간경향 2위 | 김준일 “민주, 서울 20석 아래 될 수도···조희대·한준호 곳곳에서 논란” | https://n.news.naver.com/article/033/0000054068?ntype=RANKING
-주간경향 3위 | 이혜영 “40억 빚 대납” VS 이상민 “모든 채무 내가 갚았다”···이혼 21년 만 ‘빚 공방’ | https://n.news.naver.com/article/033/0000054078?ntype=RANKING
-주간경향 4위 | 박지원 “한준호, 숨소리·이름 외에 다 거짓말 아니냐. 개과천선해야” | https://n.news.naver.com/article/033/0000054075?ntype=RANKING
-주간경향 5위 | 원광보건전문대 졸업생들의 한준호 취임 축하 현수막, 정말 걸렸을까 | https://n.news.naver.com/article/033/0000054066?ntype=RANKING
-한겨레21 1위 | 내란 가담한 특전사 지휘관들, 일관되거나 돌변하거나 | https://n.news.naver.com/article/036/0000054591?ntype=RANKING
-한겨레21 2위 | 조희대 대법원장이 침묵하는 사이 | https://n.news.naver.com/article/036/0000054592?ntype=RANKING
-한겨레21 3위 | 테러범 브레이비크의 선언문에 드러난 극우가 꿈꾸는 세계 | https://n.news.naver.com/article/036/0000054594?ntype=RANKING
-한겨레21 4위 | 퐁피두로부터 부산 앞바다 지켜낸, ‘아줌마 화가’ 방정아의 용기 | https://n.news.naver.com/article/036/0000054588?ntype=RANKING
+코리아헤럴드 5위 | 'We are not ATMs': Foreign students protest steeper tuition fee hikes in Korea | https://n.news.naver.com/article/044/0000293512?ntype=RANKING
+한겨레21 1위 | 테러범 브레이비크의 선언문에 드러난 극우가 꿈꾸는 세계 | https://n.news.naver.com/article/036/0000054594?ntype=RANKING
+한겨레21 2위 | ‘팔방미인’ 아마의 삶, 인생과 너무 흡사하잖아? | https://n.news.naver.com/article/036/0000054598?ntype=RANKING
+한겨레21 3위 | ‘승무원 비행시간 단축’ 반대하는 대한항공노조가 해야 할 일 | https://n.news.naver.com/article/036/0000054597?ntype=RANKING
+한겨레21 4위 | 연인 못 만나면 어때?…‘우리끼리 연프’ 해봐요 | https://n.news.naver.com/article/036/0000054596?ntype=RANKING
 한겨레21 5위 | 1.8% 바늘구멍 뚫기 언제까지… 난민신청자 완지의 ‘한 평 삶’ | https://n.news.naver.com/article/036/0000054593?ntype=RANKING
-시대신문 1위 | 버핏, 가족·본사 직원에 유산 남겨…6개월 근속 시 1억 받아 | https://n.news.naver.com/article/417/0001167939?ntype=RANKING
-시대신문 2위 | 경찰, 한동훈 에코백으로 가격한 70대 여성 신병 확보 | https://n.news.naver.com/article/417/0001168046?ntype=RANKING
-시대신문 3위 | '모두의 AI' 이렇게 쓰세요…3사 서비스별 활용 팁 | https://n.news.naver.com/article/417/0001168027?ntype=RANKING
-시대신문 4위 | 시진핑, 미 G20 생수 거부…수행원이 챙긴 개인 보온병만 사용 | https://n.news.naver.com/article/417/0001167994?ntype=RANKING
-시대신문 5위 | 어두운 기내서 플래시만 7번?…국대 이동경 "불편드려 죄송" | https://n.news.naver.com/article/417/0001167904?ntype=RANKING
-주간동아 1위 | PC·스마트폰 부진에 메모리 가격 하락… 삼성전자 4분기 매출 전망치 밑돌 듯 | https://n.news.naver.com/article/037/0000039337?ntype=RANKING
-주간동아 2위 | 급증하는 어린이 ADHD와 아토피… 어른이 만든 환경에 보내는 경고 신호 | https://n.news.naver.com/article/037/0000039318?ntype=RANKING
-주간동아 3위 | 계약갱신권 끝난 세입자가 마주한 억대 전셋값 상승 폭탄 | https://n.news.naver.com/article/037/0000039316?ntype=RANKING
-주간동아 4위 | [영상] “AI는 내 손안의 애널리스트… 든든한 투자 참모” | https://n.news.naver.com/article/037/0000039310?ntype=RANKING
-주간동아 5위 | 복합 질환인 반려견 아토피피부염, 약물과 장기 관리 병행해야 | https://n.news.naver.com/article/037/0000039317?ntype=RANKING
-주간조선 1위 | 故 이채원양 어머니 "차라리 풀어줘라, 내가 죽이겠다"…장윤기 무기징역에 절규 | https://n.news.naver.com/article/053/0000063886?ntype=RANKING
-주간조선 2위 | 각종 논란 속 취임한 한준호, 취임식 건너뛰고 제설 현장으로 | https://n.news.naver.com/article/053/0000063885?ntype=RANKING
-주간조선 3위 | '배신자' 고성 속 얼굴 맞고 주저앉은 한동훈…"아프네요" | https://n.news.naver.com/article/053/0000063884?ntype=RANKING
-주간조선 4위 | 영등포 8중 추돌로 1명 사망…30대 버스기사 "브레이크 안 들어" | https://n.news.naver.com/article/053/0000063877?ntype=RANKING
-주간조선 5위 | 금값 바닥 찍었나? 13년 만에 금 350㎏ 사들인 한은 | https://n.news.naver.com/article/053/0000063862?ntype=RANKING
-일다 1위 | 소녀들이 배운 로맨스, 중년이 되어 다시 쓰다 | https://n.news.naver.com/article/007/0000008353?ntype=RANKING
+프레시안 1위 | [속보] '박상용 면직'에 반발하는 검사들 "대체 무슨 사유 짜 맞춰 갖다 붙인 건지 너무 궁금해" | https://n.news.naver.com/article/002/0002470838?ntype=RANKING
+프레시안 2위 | 李대통령, 강금실·홍익표·임웅순 임명 수순…청문보고서 재요청 | https://n.news.naver.com/article/002/0002470741?ntype=RANKING
+프레시안 3위 | [속보] ''尹 멘토' 신평 "한준호의 거짓말은 이재명의 얼굴이 되어버렸다" | https://n.news.naver.com/article/002/0002470781?ntype=RANKING
+프레시안 4위 | [속보] 진중권, 이재명 정권에 "중범죄 피의자를 보스로 모신 이익공동체로 똘똘 뭉친 양아치들 정권" | https://n.news.naver.com/article/002/0002470668?ntype=RANKING
+프레시안 5위 | [속보] "尹 파면 8 대 0 설득했다" 문형배, 국힘 인사가 직권남용으로 고발했다 | https://n.news.naver.com/article/002/0002470731?ntype=RANKING
+이코노미스트 1위 | "젠슨 황, 불륜 상대 더 나왔다...외국인 여성들 포함" (NYT) | https://n.news.naver.com/article/243/0000107254?ntype=RANKING
+이코노미스트 2위 | ‘국민 SUV’ 싼타페, 3년 만에 환골탈태 | https://n.news.naver.com/article/243/0000107232?ntype=RANKING
+이코노미스트 3위 | '컴퓨터 여신' 황신혜, 명품만 입는 줄 알았더니…아울렛서 고른 운동화 가격 '헉' | https://n.news.naver.com/article/243/0000107244?ntype=RANKING
+이코노미스트 4위 | [오늘의증시] 4800선 내주더니 '급락' 극복...삼전닉스 반등에 5000피 '턱걸이' | https://n.news.naver.com/article/243/0000107263?ntype=RANKING
+이코노미스트 5위 | [단독] 한은 세종으로 가나…2029년 이전 관련 논의 | https://n.news.naver.com/article/243/0000107250?ntype=RANKING
+일다 1위 | 혼자의 시대지만 우린 ‘혼자 늙지 않는다’ | https://n.news.naver.com/article/007/0000008355?ntype=RANKING
 일다 2위 | The Questions That Need to be Asked Now | https://n.news.naver.com/article/007/0000008354?ntype=RANKING
-시사IN 1위 | “우리 당에 일명 ‘주진우병’이 돌고 있다” [2026 쇼츠 국감 대해부] | https://n.news.naver.com/article/308/0000039102?ntype=RANKING
-시사IN 2위 | 국회의 ‘쇼츠 대장’, 바로 이 의원이었다 [2026 쇼츠 국감 대해부] | https://n.news.naver.com/article/308/0000039103?ntype=RANKING
-시사IN 3위 | 박지원 “한준호 비판할 수 있지만 대통령 인사권 보호해야” [김은지의 뉴스IN] | https://n.news.naver.com/article/308/0000039105?ntype=RANKING
-시사IN 4위 | 세종 흉기난동 사건, 스토킹 가해자 통제 실패한 이유 | https://n.news.naver.com/article/308/0000039099?ntype=RANKING
-시사IN 5위 | 자본주의와 거리두는 비법 [새로 나온 책] | https://n.news.naver.com/article/308/0000039104?ntype=RANKING
-기자협회보 1위 | 송현정 KBS 보도국장 임명… 지상파 뉴스룸 수장 '여성시대' | https://n.news.naver.com/article/127/0000040207?ntype=RANKING
-기자협회보 2위 | '유리천장' 깬 보도국장들… 뉴스 혁신 이끌길 | https://n.news.naver.com/article/127/0000040205?ntype=RANKING
-기자협회보 3위 | SBS 8뉴스 1월 개편… 심층보도·스탠드업 강조 | https://n.news.naver.com/article/127/0000040200?ntype=RANKING
-기자협회보 4위 | 제4회 '쉬운 우리말글 기자상' 시상… 12명 수상 | https://n.news.naver.com/article/127/0000040201?ntype=RANKING
-기자협회보 5위 | 올해도 기록 없이 정해진 825조 정부예산 | https://n.news.naver.com/article/127/0000040199?ntype=RANKING
-조세일보 1위 | 버핏 유언장 공개…비서에 40억, 본사 직원에 최소 1억씩 | https://n.news.naver.com/article/123/0002396236?ntype=RANKING
-조세일보 2위 | SK하이닉스 '자사주 매입' 종료, 삼성전자는 75조원 '주주환원' 임박...주가 향방은? [주가동향] | https://n.news.naver.com/article/123/0002396161?ntype=RANKING
-조세일보 3위 | "그냥 잠 좀 못 자는 건데"… 방치한 불면증, 괜찮을까? | https://n.news.naver.com/article/123/0002396240?ntype=RANKING
-조세일보 4위 | 유가 충격에 반도체값까지…한은 “물가 목표 웃도는 흐름 상당기간 지속” | https://n.news.naver.com/article/123/0002396207?ntype=RANKING
-조세일보 5위 | 中 낸드 물량 공세에도…삼전닉스가 증설 서두르지 않는 이유 | https://n.news.naver.com/article/123/0002396185?ntype=RANKING
-여성신문 1위 | 서울대 교수·대통령상 수상자…국악계 성폭력 가해 3인 지목 | https://n.news.naver.com/article/310/0000142675?ntype=RANKING
-여성신문 2위 | “먼저 총알 맞는 건 여성” AI 윤리 연구자의 경고 | https://n.news.naver.com/article/310/0000142655?ntype=RANKING
-여성신문 3위 | 불편하다면 마음껏 불편해하라, 더 천천히 더 강렬하게 | https://n.news.naver.com/article/310/0000142645?ntype=RANKING
-여성신문 4위 | 지상파 3사 ‘여성 보도국장 시대’ 열렸다… 송현정·이언주·정호선 | https://n.news.naver.com/article/310/0000142663?ntype=RANKING
-여성신문 5위 | “참지 않겠다, 가해자가 떠나야” 용기 낸 국악계 성폭력 피해자들 | https://n.news.naver.com/article/310/0000142676?ntype=RANKING
-이코노미스트 1위 | "이 사람까지 받았다고?" 워런 버핏 유언장 공개되자...'이해 충돌' 우려 제기 | https://n.news.naver.com/article/243/0000107199?ntype=RANKING
-이코노미스트 2위 | "본의 아니게 두 집 살림" 김구라 고심, 왜?...발목 잡은 '이것' 살펴보니 | https://n.news.naver.com/article/243/0000107197?ntype=RANKING
-이코노미스트 3위 | 한번 타면 못 돌아가…수입 전기차주 79% “또 전기차” | https://n.news.naver.com/article/243/0000107215?ntype=RANKING
-이코노미스트 4위 | [영상] 한동훈, 대법원장 탄핵 반대 집회서 봉변 | https://n.news.naver.com/article/243/0000107230?ntype=RANKING
-이코노미스트 5위 | [오늘의증시] 삼전 시총 '1000조' 장중 깨졌다…SK하닉도 급락에 동학개미 '패닉' | https://n.news.naver.com/article/243/0000107219?ntype=RANKING
-월간 산 1위 | "한국 온 김에" 아니라 "등산하러 한국 온다" | https://n.news.naver.com/article/094/0000014029?ntype=RANKING
-월간 산 2위 | 몽골 성산에 가장 많은 쓰레기는 '한국 담배 꽁초' [산지컬 30년 클린산행 이상복씨] | https://n.news.naver.com/article/094/0000014028?ntype=RANKING
-월간 산 3위 | 도열한 1,000m급 고봉들을 포근히 감싸안은 거창 진산 [지도 위를 걷다 건흥산·망덕산] | https://n.news.naver.com/article/094/0000014031?ntype=RANKING
-월간 산 4위 | "스키부터 선글라스까지 경량, 경량" [GEAR 2026 |파타고니아 애슬릿 이경훈] | https://n.news.naver.com/article/094/0000014027?ntype=RANKING
-월간 산 5위 | "가벼울수록 멀리 간다" 160km 트레일러너의 선택 [GEAR 2026 | 아크테릭스 애슬릿 염주호] | https://n.news.naver.com/article/094/0000014030?ntype=RANKING
+더팩트 1위 | 급락 딛고 5000선 되찾은 코스피…코스닥은 로봇주에 발목 | https://n.news.naver.com/article/629/0000562370?ntype=RANKING
+더팩트 2위 | 李 대통령, 지지율 20%대로…40대 지지율 10.9%p 급락 | https://n.news.naver.com/article/629/0000562087?ntype=RANKING
+더팩트 3위 | 대학가 '조희대 파면' 목소리도 확산…맞불 시국선언에 곳곳 충돌 | https://n.news.naver.com/article/629/0000562419?ntype=RANKING
+더팩트 4위 | "빌드업 의심"…박상용 면직에 불붙는 '이재명 공소취소' | https://n.news.naver.com/article/629/0000562402?ntype=RANKING
+더팩트 5위 | 행안부, 한준호 '중수청 직무 회피' 권익위에 문의 | https://n.news.naver.com/article/629/0000562382?ntype=RANKING
+동아사이언스 1위 | 전공의 시급 평균 1만2716원…간호사 73% 수준 | https://n.news.naver.com/article/584/0000040611?ntype=RANKING
+동아사이언스 2위 | [의학바이오게시판] "비만약으로 소비되는 마운자로, 당뇨 급여화가 우선" 外 | https://n.news.naver.com/article/584/0000040602?ntype=RANKING
+동아사이언스 3위 | 컴퓨터 생성 '난수'를 데이터로 제시한 논문 500편 공개…韓 참여 논문도 26건 | https://n.news.naver.com/article/584/0000040612?ntype=RANKING
+동아사이언스 4위 | "폭염으로 '응급실 입원비' 2030년대 후반 최대 645억" | https://n.news.naver.com/article/584/0000040610?ntype=RANKING
+동아사이언스 5위 | 월경불순 겪는 여성, 장내 미생물 다양성 낮고 체질량지수 높다 | https://n.news.naver.com/article/584/0000040605?ntype=RANKING
+대구MBC 1위 | 조희대 대법원장 탄핵 소추 이후 첫 현직 법원장 사의 | https://n.news.naver.com/article/657/0000058573?ntype=RANKING
+대구MBC 2위 | 한동훈 의원에게 가방 휘두른 70대 여성 입건 | https://n.news.naver.com/article/657/0000058571?ntype=RANKING
+대구MBC 3위 | 정부 주도 '스포츠·공연 복합형 돔구장' 대구시 1차 서면 평가 통과 | https://n.news.naver.com/article/657/0000058589?ntype=RANKING
+대구MBC 4위 | 흐리고 곳곳에 약한 비···12월 17일 목요일도 흐리고 오전에 비 | https://n.news.naver.com/article/657/0000058588?ntype=RANKING
+대구MBC 5위 | 2만 5,000원 야구표를 25만 원에···매크로 암표 일당 검거 | https://n.news.naver.com/article/657/0000058580?ntype=RANKING
+더스쿠프 1위 | 국민 건강 위해 담배가격 인상? 제발 그만하세요 [담뱃값 인상론 맹점①] | https://n.news.naver.com/article/665/0000008785?ntype=RANKING
+더스쿠프 2위 | 이른 아침 가족 깰까봐… 아빠는 조용히 국에 밥을 말았다&#160;[노동의 표정] | https://n.news.naver.com/article/665/0000008784?ntype=RANKING
+더스쿠프 3위 | 수능 수학 22점에도…이 대통령, "잘키운 모두아이 열끌로드 안부럽다" | https://n.news.naver.com/article/665/0000008782?ntype=RANKING
+더스쿠프 4위 | 유독 비싼 한강공원 편의점… 상인의 장삿속만 문제일까 | https://n.news.naver.com/article/665/0000008778?ntype=RANKING
+더스쿠프 5위 | AI의 인류 멸종법은 안락사? 앤트로픽 CEO의 낙관과 캐나다의 비관 | https://n.news.naver.com/article/665/0000008781?ntype=RANKING
 신동아 1위 | 천재 1명에 저당 잡힌 기술 패권…韓도 남 일 아니다 | https://n.news.naver.com/article/262/0000019927?ntype=RANKING
-신동아 2위 | 모래 위에 쌓아 올린 ‘흙수저 천재’라는 위험한 거짓말&#160; | https://n.news.naver.com/article/262/0000019925?ntype=RANKING
-신동아 3위 | 좋은 판단과 나쁜 판단 가르는 네 가지 차이 | https://n.news.naver.com/article/262/0000019923?ntype=RANKING
-신동아 4위 | 난임 치료, 약 ‘덜어내는 의사’ 찾아야 하는 이유 | https://n.news.naver.com/article/262/0000019924?ntype=RANKING
+신동아 2위 | 강제 북송 트라우마 소환…‘원코리아’ 담론 세워라! | https://n.news.naver.com/article/262/0000019930?ntype=RANKING
+신동아 3위 | 진짜 민심은 2027년 ‘대법원장 탄핵’ 심판 이후 드러난다 | https://n.news.naver.com/article/262/0000019928?ntype=RANKING
+신동아 4위 | [시마당] 굳이 고지 | https://n.news.naver.com/article/262/0000019929?ntype=RANKING
 신동아 5위 | 지속 가능 코리아를 위한 필요충분조건, ‘자강’과 ‘연대’ | https://n.news.naver.com/article/262/0000019926?ntype=RANKING
-국제신문 1위 | 曺탄핵 규탄 온라인서명 이틀 만에 50만 명 육박 | https://n.news.naver.com/article/658/0000164085?ntype=RANKING
-국제신문 2위 | 방청석 초등생 두고 “교육감이 동원”…부끄러운 부산시의회 | https://n.news.naver.com/article/658/0000164076?ntype=RANKING
-국제신문 3위 | 문형배 “尹심판 앞 文 나 못 믿나 생각” 논란…“부담 말한 것” | https://n.news.naver.com/article/658/0000164083?ntype=RANKING
-국제신문 4위 | 서산 스쿨존서 횡단보도 건너던 초등생, 통근버스에 치여 숨져 | https://n.news.naver.com/article/658/0000164086?ntype=RANKING
-국제신문 5위 | [속보]7년 치매 남편 '간병살인' 80대 아내, 징역 5년 확정 | https://n.news.naver.com/article/658/0000164023?ntype=RANKING
-JIBS 1위 | 얼굴 맞고 주저앉은 한동훈 “힘들어도 함께 가겠습니다”… 서명 14만 명 돌파 | https://n.news.naver.com/article/661/0000088111?ntype=RANKING
-JIBS 2위 | 이화영 가석방 요구에 장동혁 "짜놓은 판이냐.. 타이밍도 기가 막혀" | https://n.news.naver.com/article/661/0000088098?ntype=RANKING
-JIBS 3위 | '학력 논란' 매듭 짓기?.. 한준호, 임명 하루 전 원광보건대 찾아 '손하트' | https://n.news.naver.com/article/661/0000088052?ntype=RANKING
-JIBS 4위 | ‘국민 배당’ 하루 만에 ‘국민 지갑 수호’… 장동혁 “돈으로 지지율 사는 판 끝났다” | https://n.news.naver.com/article/661/0000088082?ntype=RANKING
-JIBS 5위 | 문형배 "임명해 놓고 저를 못 믿나".. 장동혁 "文 뜻에 따라 尹 탄핵했다는 소리" | https://n.news.naver.com/article/661/0000088084?ntype=RANKING
-중앙SUNDAY 1위 | 컴투스엔 무아, 스마트글래스 시대 대응…AI마인드케어 확장 모색 | https://n.news.naver.com/article/353/0000057626?ntype=RANKING
-중앙SUNDAY 2위 | 크리컷, 스티커 프린터 ‘스티커픽스’ 국내 첫선…와디즈 본펀딩 개시 | https://n.news.naver.com/article/353/0000057622?ntype=RANKING
-레이디경향 1위 | 좀처럼 줄지 않는 뱃살…내장지방 빼려면 바꿔야 할 습관 4가지 | https://n.news.naver.com/article/145/0000024526?ntype=RANKING
-레이디경향 2위 | 따뜻해야 잠이 솔솔 올까?…숙면 적정 온도는 | https://n.news.naver.com/article/145/0000024528?ntype=RANKING
-레이디경향 3위 | “운동할 시간 없다고요?” 걷는 방식만 바꿔도 20년 더 산다 | https://n.news.naver.com/article/145/0000024527?ntype=RANKING
-레이디경향 4위 | 50대 이상 주목…6개월간 매일 ‘땅콩버터’ 43g 먹었더니 | https://n.news.naver.com/article/145/0000024529?ntype=RANKING
-레이디경향 5위 | 겨울만 되면 변비가 심해지는 이유…왜? | https://n.news.naver.com/article/145/0000024522?ntype=RANKING
+매경이코노미 1위 | 변호사 어떡하나…AI로 소송 준비, 보험사 이겼다 | https://n.news.naver.com/article/024/0000110349?ntype=RANKING
+매경이코노미 2위 | 안랩 주가 ‘불기둥’…안철수 1년 새 4000억원 벌었다 | https://n.news.naver.com/article/024/0000110357?ntype=RANKING
+매경이코노미 3위 | “반포현대 179억원”…재건축 조합들 ‘재초환’ 집단행동 | https://n.news.naver.com/article/024/0000110356?ntype=RANKING
+매경이코노미 4위 | 국힘, ‘한준호 방지법’ 추진…“위증하면 엄중 처벌” | https://n.news.naver.com/article/024/0000110359?ntype=RANKING
+매경이코노미 5위 | 美 긴축·보안 우려 겹친 비트코인…3만6000弗대 추락 경고 | https://n.news.naver.com/article/024/0000110353?ntype=RANKING
+코메디닷컴 1위 | “탄수화물인데 살 빠진다?”…배불리 먹고도 살찔 걱정 없는 ‘이 음식’ 뭐길래? | https://n.news.naver.com/article/296/0000108649?ntype=RANKING
+코메디닷컴 2위 | “입술도 수술로 축소된다?”…가수 니엘, 성형외과 의사 견적 받아보니 | https://n.news.naver.com/article/296/0000108673?ntype=RANKING
+코메디닷컴 3위 | “골수 속 ‘암의 싹’ 꼼짝 마!”&#8943;혈액암 예방·관리에 좋은 식품 3 | https://n.news.naver.com/article/296/0000108648?ntype=RANKING
+코메디닷컴 4위 | “매일 입에 이걸 넣었다니”&#8943;수저에 세균·냄새까지, 설거지 ‘이것’ 놓쳤나? | https://n.news.naver.com/article/296/0000108675?ntype=RANKING
+코메디닷컴 5위 | 술 끊었더니 몸에 나타나는 놀라운 변화…간 회복되고 있다는 신호는? | https://n.news.naver.com/article/296/0000108655?ntype=RANKING
+전주MBC 1위 | 민주당, '서울대 10개' 전북대 추가.. 금융중심지 '지원' | https://n.news.naver.com/article/659/0000049613?ntype=RANKING
+전주MBC 2위 | 전교조 전북지부 "완주 A중학교 교사들, 교장 갑질 피해 호소" | https://n.news.naver.com/article/659/0000049628?ntype=RANKING
+전주MBC 3위 | "김민석 대표는 전북 예산 자화자찬 앞서 소외부터 바로잡으라" | https://n.news.naver.com/article/659/0000049620?ntype=RANKING
+전주MBC 4위 | "수확할 만하면 비".. 이상기후에 겨울 작물 '직격탄' | https://n.news.naver.com/article/659/0000049565?ntype=RANKING
+전주MBC 5위 | 민주당 "전북 예산 11조 돌파".. 전북 산업지도 바꾼다 | https://n.news.naver.com/article/659/0000049606?ntype=RANKING
+한경비즈니스 1위 | “벼랑 끝 소상공인” 정부가 꺼낸 카드는 | https://n.news.naver.com/article/050/0000114610?ntype=RANKING
+한경비즈니스 2위 | 사상 초유 적자…삼성전자 DX 임원 600명 연봉 동결 | https://n.news.naver.com/article/050/0000114593?ntype=RANKING
+한경비즈니스 3위 | 우아한형제들, 사명 바꾼다…내년 1월부터 '배민'으로 | https://n.news.naver.com/article/050/0000114607?ntype=RANKING
+한경비즈니스 4위 | “집값보다 더 올랐다” 월세 비상 | https://n.news.naver.com/article/050/0000114606?ntype=RANKING
+한경비즈니스 5위 | 반도체 호황에 가려진 韓 성장의 위기…최태원 '5년 시한론' 경고 | https://n.news.naver.com/article/050/0000114601?ntype=RANKING
+주간동아 1위 | 전 국민 무료 ‘모두의 AI’ 출시… KTX 예매 등 공공서비스 연동 강점 | https://n.news.naver.com/article/037/0000039343?ntype=RANKING
+주간동아 2위 | 카리스마 없는 정직함으로 네타냐후 19년 집권 끝낸 아이젠코트 | https://n.news.naver.com/article/037/0000039341?ntype=RANKING
+주간동아 3위 | 전투기에 신형 미사일 장착… 북한, 30년 만에 공군력 현대화 박차 | https://n.news.naver.com/article/037/0000039340?ntype=RANKING
+주간동아 4위 | 반도체 호황에도 내수 침체… 고소득층 지갑은 해외에서 열렸다 | https://n.news.naver.com/article/037/0000039339?ntype=RANKING
+주간동아 5위 | 계약갱신권 끝난 세입자가 마주한 억대 전셋값 상승 폭탄 | https://n.news.naver.com/article/037/0000039316?ntype=RANKING
+기자협회보 1위 | 심층면접, 금속탐지기… AI가 바꾼 신춘문예·백일장 풍경 | https://n.news.naver.com/article/127/0000040213?ntype=RANKING
+기자협회보 2위 | EBS 새 사장에 추덕담 수석 내정 | https://n.news.naver.com/article/127/0000040214?ntype=RANKING
+기자협회보 3위 | 서울시, 도심·비도심 마라톤 축소 방침… 언론사 사업도 제동 | https://n.news.naver.com/article/127/0000040210?ntype=RANKING
+기자협회보 4위 | 송현정 KBS 보도국장 임명… 지상파 뉴스룸 수장 '여성시대' | https://n.news.naver.com/article/127/0000040207?ntype=RANKING
+기자협회보 5위 | 중앙일보, 중앙홀딩스서 '중앙일보' 상표권 128억원에 인수 | https://n.news.naver.com/article/127/0000040211?ntype=RANKING
+시사IN 1위 | 박지원 “한준호 비판할 수 있지만 대통령 인사권 보호해야” [김은지의 뉴스IN] | https://n.news.naver.com/article/308/0000039105?ntype=RANKING
+시사IN 2위 | “우리 당에 일명 ‘주진우병’이 돌고 있다” [2026 쇼츠 국감 대해부] | https://n.news.naver.com/article/308/0000039102?ntype=RANKING
+시사IN 3위 | 국회의 ‘쇼츠 대장’, 바로 이 의원이었다 [2026 쇼츠 국감 대해부] | https://n.news.naver.com/article/308/0000039103?ntype=RANKING
+시사IN 4위 | 젠슨 황 사태의 아이러니, 중국의 기술 자립 앞당기나 | https://n.news.naver.com/article/308/0000039107?ntype=RANKING
+시사IN 5위 | 자본주의와 거리두는 비법 [새로 나온 책] | https://n.news.naver.com/article/308/0000039104?ntype=RANKING
+시대신문 1위 | 이 대통령 지지율 20%대 추락…"더 떨어지면 국정 어려워" | https://n.news.naver.com/article/417/0001168147?ntype=RANKING
+시대신문 2위 | 삼성전자 DX 임원 600여명, 내년 연봉 동결 | https://n.news.naver.com/article/417/0001168137?ntype=RANKING
+시대신문 3위 | 김혜경 여사 G20 패션이 2억원대?…이 대통령 "남대문서 산 팔찌" | https://n.news.naver.com/article/417/0001168065?ntype=RANKING
+시대신문 4위 | 미중 반도체 협력 합의…이 대통령, 19일 트럼프와 정상회담 | https://n.news.naver.com/article/417/0001168164?ntype=RANKING
+시대신문 5위 | 3년여 만에 새 단장한 싼타페, 하이브리드·AI로 상품성 높여 | https://n.news.naver.com/article/417/0001168071?ntype=RANKING
+코리아중앙데일리 1위 | Why Lee went all-in on his Han Jun-ho gamble | https://n.news.naver.com/article/640/0000098231?ntype=RANKING
+코리아중앙데일리 2위 | Korea's IPO fever cools as listings lose value, firms scrap plans | https://n.news.naver.com/article/640/0000098247?ntype=RANKING
+코리아중앙데일리 3위 | AI is thirsty, but Korea’s water infrastructure is running short of funds | https://n.news.naver.com/article/640/0000098246?ntype=RANKING
+코리아중앙데일리 4위 | Korea's economy continues to grow. So why is consumption in a funk? | https://n.news.naver.com/article/640/0000098264?ntype=RANKING
+코리아중앙데일리 5위 | Chinese military sought Nvidia chips for nuclear and surveillance projects: Report | https://n.news.naver.com/article/640/0000098280?ntype=RANKING
+국제신문 1위 | [속보] 경찰, ‘영등포 8중 추돌사고’ 버스기사 구속영장 검토…페달 잘못 밟아 | https://n.news.naver.com/article/658/0000164129?ntype=RANKING
+국제신문 2위 | [속보] 음주 뺑소니 사고 내고 번호판 떨어뜨려 덜미…50대 남성 검거 | https://n.news.naver.com/article/658/0000164119?ntype=RANKING
+국제신문 3위 | ‘배달 오토바이 거부’ 청담동 아파트, 경찰에 “집회 막아달라” 공문 | https://n.news.naver.com/article/658/0000164122?ntype=RANKING
+국제신문 4위 | 사하구 하단~금정구 구서에 지하 고속도로 들어선다 | https://n.news.naver.com/article/658/0000164100?ntype=RANKING
+국제신문 5위 | 방청석 초등생 두고 “교육감이 동원”…부끄러운 부산시의회 | https://n.news.naver.com/article/658/0000164076?ntype=RANKING
+주간경향 1위 | 한동훈, 얼굴 때린 ‘70대 여성’ 입건한 경찰에 “엄정하게 수사해달라” | https://n.news.naver.com/article/033/0000054089?ntype=RANKING
+주간경향 2위 | 얼굴 맞고 쓰러진 한동훈에, 민주 수석대변인 “2024년 파습 때 이 대통령 얼마나 의연했나” | https://n.news.naver.com/article/033/0000054097?ntype=RANKING
+주간경향 3위 | ‘조희대 탄핵’ 외신설명회 언론 보도에, 노종면 “기사를 그 따위로 쓰냐” | https://n.news.naver.com/article/033/0000054094?ntype=RANKING
+주간경향 4위 | 이진숙 “한준호 임명 기준이라면 나는 총리를 해야 하나” | https://n.news.naver.com/article/033/0000054099?ntype=RANKING
+주간경향 5위 | “윤석열 파면 8대0 설득” “저를 그렇게 못믿나” 문형배, 직권남용 고발 | https://n.news.naver.com/article/033/0000054093?ntype=RANKING
+JIBS 1위 | 김재섭, 대학생 시국선언 ‘복붙’ 의심한 민주당에 “그때도 배후 있었고, 복붙 탓인가?” | https://n.news.naver.com/article/661/0000088130?ntype=RANKING
+JIBS 2위 | 국힘 대변인, '봉변' 당한 한동훈에 "민주당 특급도우미" | https://n.news.naver.com/article/661/0000088140?ntype=RANKING
+JIBS 3위 | “대통령 뜻 이해 못하겠다” 친명도 쓴소리… 한준호 첫 출근 날 공무원노조까지 반발 | https://n.news.naver.com/article/661/0000088132?ntype=RANKING
+JIBS 4위 | 정청래 “조희대 탄핵, 당내 통합 연결고리”… 한준호엔 왜 침묵했나 | https://n.news.naver.com/article/661/0000088159?ntype=RANKING
+JIBS 5위 | 이진숙 "한준호 임명 기준이면 나는 총리해야 하나" | https://n.news.naver.com/article/661/0000088157?ntype=RANKING
+레이디경향 1위 | 따뜻해야 잠이 솔솔 올까?…숙면 적정 온도는 | https://n.news.naver.com/article/145/0000024528?ntype=RANKING
+레이디경향 2위 | 좀처럼 줄지 않는 뱃살…내장지방 빼려면 바꿔야 할 습관 4가지 | https://n.news.naver.com/article/145/0000024526?ntype=RANKING
+레이디경향 3위 | “몸에 좋대서 매일 먹었는데···” 브로콜리 자주 먹으면 안 되는 사람들 | https://n.news.naver.com/article/145/0000024530?ntype=RANKING
+레이디경향 4위 | “운동할 시간 없다고요?” 걷는 방식만 바꿔도 20년 더 산다 | https://n.news.naver.com/article/145/0000024527?ntype=RANKING
+레이디경향 5위 | ‘김혜경 여사 효과’ 12만원대 국산 시계 ‘품절’됐다 | https://n.news.naver.com/article/145/0000024531?ntype=RANKING
 
-### 네이트 많이 본 뉴스 - 전체 (46개)
-1위 | 한동훈 영남대 집회 참가중 얼굴 맞고 쓰러져(종합) | https://news.nate.com/view/20261215n32318
-6위 | 거짓 인생 살아도 장관 되는 나라 | https://news.nate.com/view/20261215n00521
-7위 | 이채원 양 유족 "이럴 거면 장윤기 풀어줘라…내가 죽이겠다" 절규 | https://news.nate.com/view/20261215n15840
-8위 | 집회 현장서 날아온 물건에 맞아 주저앉은 한동훈…70대 여성 조사 | https://news.nate.com/view/20261215n35278
-9위 | '오토바이 제한' 청담르엘, 배달 기사들 출입 '통제' 초소까지 설치했다 | https://news.nate.com/view/20261215n01892
-10위 | [속보]문재인 전 대통령 '뇌물 혐의' 국민참여재판 취소 | https://news.nate.com/view/20261215n21240
-11위 | 김어준, 3500만뷰 '이삭토스트 알바생'에 "뭐가 대단하냐" | https://news.nate.com/view/20261215n03560
-12위 | 유승민 딸 감사 결과에 인천대 사과…劉 "결백"·고민정 "적반하장" | https://news.nate.com/view/20261215n11157
-13위 | 한준호 "국민 생명·안전 지키며 더 겸허하게 최선 다할 것" | https://news.nate.com/view/20261215n06026
-14위 | 'NEON' 챌린지 대박났는데…제이블랙, 저작권료에 아쉬움 "안무비만 받아... | https://news.nate.com/view/20261215n36134
-15위 | 무기징역 받아도 20년이면 출소…국민 절반은 "사형제 유지 찬성" | https://news.nate.com/view/20261215n01820
-16위 | 한준호 "하루하루 실적으로 국민께 입증·보답하겠다" | https://news.nate.com/view/20261215n08131
-17위 | [공식] 이혜영 측, 이상민 반박에 "사실 기반 방송…사과 의사 없다고 판단... | https://news.nate.com/view/20261215n21274
-18위 | "못났다"…반포 '50억짜리' 두 단지, 서로 길 막고 감정싸움? 무슨 일 | https://news.nate.com/view/20261215n22824
-19위 | 김혜경 여사 보자 활짝 웃은 멜라니아…뉴욕 이어 마이애미서도 나란히 | https://news.nate.com/view/20261215n03493
-20위 | [단독]"엄마가 김치 강요"…AI가 하라는대로 경찰에 신고한 초등생 | https://news.nate.com/view/20261215n01270
-21위 | 민심 들끓자…'국민 배당' 또 꺼낸 김민석 | https://news.nate.com/view/20261215n00504
-22위 | [단독] 정상 혈관 찔러 숨졌는데…"과실 없다" 버티는 대학병원 | https://news.nate.com/view/20261215n33604
-23위 | "몽클레르 이제 못 입겠다"…대치맘들 갈아탄 '이 패딩' | https://news.nate.com/view/20261215n30635
-24위 | [전문] '사건반장'서 논란 터진 축구 국가대표…이동경 사과 "승무원 제지 ... | https://news.nate.com/view/20261215n03597
-25위 | "버스가 차들을 줄줄이 밀고 갔다"…영등포서 8중 추돌, 1명 사망 | https://news.nate.com/view/20261215n27851
-26위 | 개인 물병 쓴 시진핑, 생체정보 유출 우려했나…G20에서 무슨 일이 | https://news.nate.com/view/20261215n35177
-27위 | 양치 후 물로 6번씩 헹구셨나요?…치과의사들이 "제발 1번만 헹구라"는 이... | https://news.nate.com/view/20261215n01324
-28위 | "피자 왜 안 나와" 여사장 폭행 40대…가해자 모친 "술 안 먹으면 천사" 뻔... | https://news.nate.com/view/20261215n02085
-29위 | "성과로 보답하겠다"는 한준호에…국무총리 "재난 대응체계 구축" 당부 | https://news.nate.com/view/20261215n13371
-30위 | '대북송금 수사' 박상용, 결국 면직…"대통령 범죄 면죄부 만들기" | https://news.nate.com/view/20261215n29750
-31위 | 李대통령, G20 정상회의 공식 일정 시작…성장·규제 완화 발언 예정 | https://news.nate.com/view/20261215n00034
-32위 | 버핏, 유서 공개…부인에 1300억, 자녀들마다 265억 | https://news.nate.com/view/20261215n03832
-33위 | '체납 유튜버' 집에서 10억 명품 압류…국세청, 고액체납자 914명 추적 | https://news.nate.com/view/20261215n15724
-34위 | [비하인드 뉴스] 자리로 보는 국격? "지난번 영부인은 부끄러웠는데" | https://news.nate.com/view/20261215n35324
-35위 | 트럼프, G20 참석 정상들에 "솔직히 몇몇은 내가 안 좋아해" | https://news.nate.com/view/20261215n17701
-36위 | "쇼예요, 쇼" vs "기름 냄새 진동"…청담 르엘 정문 앞 분신 소동 그 후 [... | https://news.nate.com/view/20261215n32281
-37위 | 트럼프 부부 옆엔 누구?…낮에도 밤에도 G20 '옆자리 외교' [앵커리포트] | https://news.nate.com/view/20261215n29146
-38위 | 40대·여성까지 떠났다…여당 핵심지지층 이탈 | https://news.nate.com/view/20261215n00416
-39위 | 김어준 '딴지그룹', 아현동 토지 145억 매입…"전액 현금인 듯" | https://news.nate.com/view/20261215n02561
-40위 | 부산 돌려차기 피해자 "曺 탄핵으로 국민은 뭘 얻게 되나" | https://news.nate.com/view/20261215n04923
-41위 | 부적격 여론에도…李, 수사기관 관할 장관에 최측근 韓 밀어붙여 | https://news.nate.com/view/20261215n01299
-42위 | "초교서도 시국선언문" 알고보니…'조희대 탄핵' 휘말린 학생들 | https://news.nate.com/view/20261215n16493
-43위 | 미상의 물체에 맞고 주저앉은 한동훈 의원 | https://news.nate.com/view/20261215n32443
-44위 | '송종국 딸' 송지아, 모두를 놀라게 한 근황 봤더니…호주 프로골프 무대 ... | https://news.nate.com/view/20261215n34376
-45위 | '기내 플래시 논란' 이동경, 잘못 인정에도 비판 폭주&#8943;사과문 내용 ... | https://news.nate.com/view/20261215n05162
-46위 | 코스피, 장중 5000선 아래로…외인 1조 넘게 던졌다 | https://news.nate.com/view/20261215n09602
-47위 | [단독] 현대차 노조, 사내 방송국 '타격' 투쟁…노사 갈등 격화 | https://news.nate.com/view/20261215n17704
-48위 | 인천서 10명에 흉기 휘두르더니…"심신미약" 주장한 최충락 | https://news.nate.com/view/20261215n21061
-49위 | "많이 부끄럽고 죄송스럽다"…'韓 국가대표+K리그 MVP' 이동경, 기내 플... | https://news.nate.com/view/20261215n22339
-50위 | 영등포 8중 추돌사고로 1명 사망…버스기사 '브레이크 미작동' 주장(종합) | https://news.nate.com/view/20261215n25502
+### 네이트 많이 본 뉴스 - 전체 (13개)
+1위 | "한국 대통령 부부, 이지용·김희영!" 美 또 외교 결례…APEC 땐 '총... | https://news.nate.com/view/20261216n23369
+2위 | "주문 폭주" 역대급 매출 이삭토스트, 알바생 2340명에 상품권 쏜다 | https://news.nate.com/view/20261216n13651
+3위 | 젠슨 황 불륜 또 나왔다…"외국 여성들과 성관계 시인" | https://news.nate.com/view/20261216n15616
+4위 | 충격 또 충격! 박승수, 전역모 쓰고 대한민국 우롱하더니…英 소속팀선 사... | https://news.nate.com/view/20261216n28462
+5위 | 구두 5만원·시계 10만원…김혜경 여사 G20 패션 '반전' | https://news.nate.com/view/20261216n03251
+6위 | 제주 우도서 실종된 50대 여성, 신고 사흘째 숨진 채 발견 | https://news.nate.com/view/20261216n27167
+7위 | 인천대 학생들 "유야무야 안돼"…유담 연구실 잠겨있어[현장] | https://news.nate.com/view/20261216n04810
+10위 | 젠슨 황, 앨리슨 황 아닌 외국 여성들과 성관계 시인 | https://news.nate.com/view/20261216n12241
+21위 | 원베일리 "놀이터 오지 마" vs 래미안 "통학로 다니지 마" 상대 차단 | https://news.nate.com/view/20261216n05415
+22위 | 안철수 주식 재산만 5300억원&#8943;1년 새 4200억원 불어났다 | https://news.nate.com/view/20261216n08352
+25위 | 차기 대선 적합도 오세훈 3연속 1위…범여 조국, 김민석 앞질러 | https://news.nate.com/view/20261216n09833
+26위 | 서대문 빌라 화재, 2명 의식불명…'담뱃불 추정' 20대女 체포(종합2보) | https://news.nate.com/view/20261216n18386
+50위 | 중학생 몰던 렌터카 '쿵' 수리비 920만원인데…"우린 못 줘" 왜?[영상] | https://news.nate.com/view/20261216n01412
 
-### 네이트 많이 본 뉴스 - 정치 (26개)
-1위 | "배신자!" 집회 현장서 봉변 당한 한동훈…"저는 괜찮습니다" | https://news.nate.com/view/20261215n33880
-6위 | 민심 들끓자…'국민 배당' 또 꺼낸 김민석 | https://news.nate.com/view/20261215n00504
-7위 | 한준호 "하루하루 실적으로 국민께 입증·보답하겠다" | https://news.nate.com/view/20261215n08131
-8위 | 40대·여성까지 떠났다…여당 핵심지지층 이탈 | https://news.nate.com/view/20261215n00416
-9위 | "언니, 우리 먼저 결혼할게" | https://news.nate.com/view/20261215n00473
-10위 | 문형배 "내가 윤 파면 8대0 만들기 위해 헌재 재판관들 설득" | https://news.nate.com/view/20261215n00333
-11위 | 부적격 여론에도…李, 수사기관 관할 장관에 최측근 韓 밀어붙여 | https://news.nate.com/view/20261215n01299
-12위 | '집회서 폭행 당한' 한동훈…배현진·한기호 "어떤 이유로도 폭력은 안 돼" | https://news.nate.com/view/20261215n35179
-13위 | '스시자로' 이어 '마라자로' | https://news.nate.com/view/20261215n00469
-14위 | 또 '국민배당' 띄운 김민석, 정부는 "검토한 적 없다"…野 "돈으로 지지율 ... | https://news.nate.com/view/20261215n01218
-15위 | 김혜경 여사, G20 배우자 오찬서 '남대문시장 팔찌' 착용…이 대통령이 선... | https://news.nate.com/view/20261215n36092
-16위 | 김혜경 여사, 이번에도 멜라니아 옆자리…英 영부인 "우영우 재밌게 봐" | https://news.nate.com/view/20261215n05385
-17위 | 박지원 "한준호, 숨소리·이름 외엔 다 거짓말 아니냐…개과천선하길" | https://news.nate.com/view/20261215n33987
-18위 | 떠나는 장관도, 오는 장관도 못 갔다…G20 외교부의 속사정 | https://news.nate.com/view/20261215n28443
-19위 | 민주 일각서 "시국선언 '복붙' 형식…경위 의심스러워" | https://news.nate.com/view/20261215n14486
-20위 | 한준호, 임명 전날 '학력 누락' 모교서 '손가락 ♥' | https://news.nate.com/view/20261215n08233
-21위 | 강유정 문체부 장관 취임 "화려한 K컬처 이면의 그늘 살필 것" | https://news.nate.com/view/20261215n34538
-22위 | 이재명 대통령, G20 기념촬영 | https://news.nate.com/view/20261215n00788
-23위 | 지지율 추락에 '총선 속앓이'만 하는 여당 의원들 | https://news.nate.com/view/20261215n35157
-24위 | [속보]李대통령 "로봇·자율주행·바이오 등 불합리한 규제 과감히 개선" | https://news.nate.com/view/20261215n00838
-25위 | 강유정 문체부 장관 취임…"문화강국 토대 키울 것" | https://news.nate.com/view/20261215n32457
-26위 | 김준일 "한준호 임명 강행, 서울 의석 수 20석 아래로 떨어질 수도"[뉴스연... | https://news.nate.com/view/20261215n08990
-27위 | 현충원 참배 마친 한준호 신임 행안장관 | https://news.nate.com/view/20261215n06190
-28위 | 김민석, 대학생 시국선언에 "조희대 탄핵은 재판 아닌 비위 때문…명료히 ... | https://news.nate.com/view/20261215n04283
-29위 | 이 대통령 "G20 다시 위대하게"…트럼프 "베리 나이스" | https://news.nate.com/view/20261215n33778
-30위 | "실패해도 괜찮아" 평론가 출신 강유정 문체장관 취임 일성 | https://news.nate.com/view/20261215n34604
+### 네이트 많이 본 뉴스 - 정치 (21개)
+1위 | 김혜경 여사 G20 패션이 2억5000만원?…알고 보니 5만원 구두에 남대... | https://news.nate.com/view/20261216n00267
+2위 | 폭행 당한 한동훈에…與대변인 "李 칼 맞았을 땐 의연했는데" | https://news.nate.com/view/20261216n18828
+3위 | 고심하는 이재명 대통령 | https://news.nate.com/view/20261216n04234
+5위 | 한준호 감쌌던 박지원 "韓, 이름 빼곤 다 거짓말…신뢰성 회복 못하면 물러... | https://news.nate.com/view/20261216n03417
+6위 | 차기 대선 적합도 오세훈 3연속 1위…범여 조국, 김민석 앞질러 | https://news.nate.com/view/20261216n09833
+7위 | "폐업하고 싶어도 돈이 없다" 자영업 폐업 62.4만 '역대 최악'[금융치료] | https://news.nate.com/view/20261216n17005
+8위 | 박지원 "한준호, 숨소리·이름 빼고 다 거짓말…직언 단 한명 없어" | https://news.nate.com/view/20261216n03289
+9위 | "어제는 서울대, 오늘은 고려대?"…조희대 탄핵 시국선언 '동일 인물' 논란... | https://news.nate.com/view/20261216n13295
+10위 | 국회의원 연봉 2년 연속 오른다…3.9% 인상안 본회의 통과 | https://news.nate.com/view/20261216n28516
+11위 | 구두 5만원·시계 10만원…김혜경 여사 G20 패션 '반전' | https://news.nate.com/view/20261216n03251
+12위 | 여권 지지율 최저치에도 '반사이익' 없는 국민의힘…20대는 무당층으로 | https://news.nate.com/view/20261216n01739
+13위 | 李대통령, 마러라고에서 트럼프와 정상회담…취임後 네번째 | https://news.nate.com/view/20261216n09302
+14위 | 김건희 변호인, 김혜경 여사 '큐빅 반지' 두고 '다이아' 사진 올리더니… | https://news.nate.com/view/20261216n14773
+18위 | 'K팝 팬' 伊총리 딸, 李대통령에 그림선물…"韓 사랑합니다" | https://news.nate.com/view/20261216n01852
+20위 | 앞자리 '2' 찍은 이 대통령 지지율, 마지노선 깨졌다…40대·서울 등 돌려 | https://news.nate.com/view/20261216n12184
+21위 | 한동훈 '봉변'에 영남대 총학 "어떠한 정치인도 부른 적 없어" | https://news.nate.com/view/20261216n25374
+24위 | 박지원 "한준호, 숨소리·이름 외엔 다 거짓말 아니냐…개과천선하길" | https://news.nate.com/view/20261215n33987
+27위 | "내 마누라가 그리 잘못했냐!" 尹 폭발시킨 한동훈의 세 조건 | https://news.nate.com/view/20261216n01559
+28위 | 민주당, '조희대 탄핵 우려' UN에 서신…"17개월간 다른 수단 모색했다" | https://news.nate.com/view/20261216n32056
+29위 | 조국혁신당, '탄핵심판 시 수사기록 확보' 헌재법 개정안 발의 | https://news.nate.com/view/20261216n25427
+30위 | [오늘의 그래픽] G20 정상 '도럴 선언'…AI·에너지·혁신·무역 협력 방... | https://news.nate.com/view/20261216n25321
 
-### 네이트 많이 본 뉴스 - 경제 (26개)
-1위 | "몽클레르 이제 못 입겠다"…대치맘들 갈아탄 '이 패딩' | https://news.nate.com/view/20261215n30635
-6위 | 삼전닉스 개미들에 전문가 조언…"억지로 버티기보다 비중 줄여야" | https://news.nate.com/view/20261215n02880
-7위 | 코스피, 장중 5000선 아래로…외인 1조 넘게 던졌다 | https://news.nate.com/view/20261215n09602
-8위 | 김구라 "집값 안 올라" 한탄하더니…일산 아파트 결국 내놨다 "매수자가 없... | https://news.nate.com/view/20261215n16662
-9위 | 네이버 오늘배송까지 나서지만…"쿠팡 따라잡기 힘들어" | https://news.nate.com/view/20261215n05499
-10위 | [단독] 물 샌 김에 집수리까지…줄줄 새는 보험금, 4년 새 2배 이상 늘었다 | https://news.nate.com/view/20261215n32555
-11위 | 백화점 식품관으로 몰리는 2030…현대百 청년 매출 21.8%↑ | https://news.nate.com/view/20261215n13466
-12위 | 이명희 자택 12년째 가장 비싼 집…전국 땅값 1위는 | https://news.nate.com/view/20261215n23184
-13위 | 빨래통에 5000만원, 옷방엔 명품 9억…위층에 숨어 산 체납자 | https://news.nate.com/view/20261215n15697
-14위 | "요즘 신혼부부 허들 너무 높네"…평균 연소득 8375만원 찍었다 | https://news.nate.com/view/20261215n02144
-15위 | [단독]삼성카드 퇴직자 15명, '성과급 반영' 퇴직금 소송 승소 | https://news.nate.com/view/20261215n35866
-16위 | '태권도 학원도 못 가요'…저소득층 아이들 울린 스포츠 바우처 '그림의 떡... | https://news.nate.com/view/20261215n01443
-17위 | 가만히 있어도 14억 더 올랐다…전국서 '가장 비싼 집' 주인은 | https://news.nate.com/view/20261215n14616
-18위 | 6개 삼성 계열사에 "기본급 300% 쏜다"…이재용, 연말 '통 큰 선물' | https://news.nate.com/view/20261215n30010
-19위 | 이스타항공 신규 리버리 1호기 공개 | https://news.nate.com/view/20261215n23894
-20위 | 기름값 아끼려 전기차 샀는데…연 2만㎞씩 7년 타야 이득 | https://news.nate.com/view/20261215n01448
-21위 | 서울 단독주택 5.5% 뛰어…강남·한강벨트 보유세 확 오른다 | https://news.nate.com/view/20261215n31085
-22위 | '세금 안 내?' 고급 차까지 견인하자…하루 만에 완납 | https://news.nate.com/view/20261215n35017
-23위 | '가챠' 열풍…한달간 신용카드 500억 긁은 '이 업종' | https://news.nate.com/view/20261215n01473
-24위 | "미국산은 못하던 걸 해주네"…'모두의 AI' 첫날 반응 | https://news.nate.com/view/20261215n33409
-25위 | 젠슨 황 되고, 최태원 안돼…SKT 모두의 AI 검열 논란 | https://news.nate.com/view/20261215n11588
-26위 | 택시·물·종량제봉투까지 다 오른다…'생활 물가' 들썩 | https://news.nate.com/view/20261215n20936
-27위 | [현장]이찬희 삼성준감위원장 "주주환원 이해상충 아냐…노사 대화 반드시 ... | https://news.nate.com/view/20261215n27329
-28위 | 세금 2억 안 내더니 빨래바구니엔 5000만원…외제차 견인하자 완납 [수민이... | https://news.nate.com/view/20261215n19215
-29위 | "한 달 만에 180조 사라졌잖아" 국민연금 논란에 김성주 이사장 "일희일비 ... | https://news.nate.com/view/20261215n15093
-30위 | 엔믹스 '승무원으로 깜짝 등장'…이스타항공 새 유니폼 공개 [TF사진관] | https://news.nate.com/view/20261215n16811
+### 네이트 많이 본 뉴스 - 경제 (14개)
+1위 | "주문 폭주" 역대급 매출 이삭토스트, 알바생 2340명에 상품권 쏜다 | https://news.nate.com/view/20261216n13651
+2위 | 박채근 피클 대표 "1000만명이 쓰는 '국민 AI 비서'로 키우겠다" | https://news.nate.com/view/20261216n00304
+3위 | 코스피 상승 전환해 5000선 회복…SK하이닉스 1%대↑ | https://news.nate.com/view/20261216n16006
+4위 | 명품백 담고, 엔화 쟁이고…시선은 '700원대' 쏠린다 | https://news.nate.com/view/20261216n00004
+5위 | 맞벌이부부 월세·자녀학원비…연말정산 더 돌려받는 법 | https://news.nate.com/view/20261216n16536
+6위 | 주말부부 월세부터 초등생 학원비까지…연말정산 혜택 확대 | https://news.nate.com/view/20261216n16423
+7위 | 작년처럼 하면 다 놓친다…올해 연말정산 새로 생긴 혜택 | https://news.nate.com/view/20261216n21917
+9위 | '이순채 효과' 대박 "창사이래 최대매출"…이삭토스트 알바 2340명에 상품... | https://news.nate.com/view/20261215n32817
+14위 | 82만명에 카카오톡으로 맞춤형 공제 혜택 알려준다…국세청, 2026년 귀속 ... | https://news.nate.com/view/20261216n16386
+15위 | "대학 2학년도 채용"…역대급 구인난에 '초강수' 꺼낸 나라 [도쿄나우] | https://news.nate.com/view/20261216n03697
+18위 | 혹평받는 '모두의 AI'…"수능 수학 22점" 글도 올라와 | https://news.nate.com/view/20261216n29027
+28위 | "미국산은 못하던 걸 해주네"…'모두의 AI' 첫날 반응 | https://news.nate.com/view/20261215n33409
+29위 | 한 달간 17% 빠졌는데 "지금이 기회다"…삼전 개미 술렁이는 이유 [주식R] | https://news.nate.com/view/20261216n07121
+30위 | 증권사 유동성 규제 23곳서 49곳으로 확대…중소형사 5년간 단계 적용 | https://news.nate.com/view/20261216n31425
 
 ### 다음 실시간 트렌드 키워드 (15개)
-1위 | 동상이몽2 제이블랙
-2위 | 이지혜 딸 생일파티
-3위 | 美 11월 생산자물가
-4위 | 모두의 AI
-5위 | 송현정 보도국장 임명
-6위 | 한동훈 집회 피습
-7위 | 나영희 모친상
-8위 | 이준혁 각성 사제복 공개
-9위 | 크래시2
-10위 | 최동원 스포츠영웅 헌액
-11위 | 김기표 탄핵소추단 참여
-12위 | 이화영 성탄절 가석방 제외
-13위 | G20
-14위 | 임문영 한준호 임명 우려
-15위 | 이혜영 이상민 채무 공방
+1위 | 농어촌 기본소득 시범지역
+2위 | 동상이몽2 제이블랙
+3위 | 정청래 조희대 탄핵 주장
+4위 | 전용기 시국선언 사과
+5위 | 노종면 외신 보도 비판
+6위 | 어벤져스 둠스데이
+7위 | 틈만나면 한효주 공명
+8위 | SKB 분할 조건부 승인
+9위 | 윤상도 사의 표명
+10위 | 증권사 유동성 규제 확대
+11위 | 이상민 이혜영 40억 반박
+12위 | 포스코홀딩스 차기 회장 선임
+13위 | 문형배 고발
+14위 | 방사선사 주사액 락스
+15위 | 아시아나 항공
